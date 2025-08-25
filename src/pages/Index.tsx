@@ -1,11 +1,14 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ContactForm } from "@/components/ContactForm";
-import { Phone, MapPin, Clock, Star, Facebook, Instagram, MessageCircle } from "lucide-react";
-import heroImage from "@/assets/hero-frites-belges.jpg";
-import tacosImage from "@/assets/tacos.jpg";
-import burgerImage from "@/assets/burger.jpg";
-import kebabImage from "@/assets/kebab.jpg";
+import HeroSlider from "@/components/HeroSlider";
+import CustomerReviews from "@/components/CustomerReviews";
+import { Phone, MapPin, Clock, Star, Facebook, Instagram, MessageCircle, ChefHat, Zap, Heart } from "lucide-react";
+import fritesImage from "@/assets/frites-belges-realistic.jpg";
+import burgerImage from "@/assets/burger-chti-realistic.jpg";
+import tacosImage from "@/assets/tacos-realistic.jpg";
+import kapSaloonImage from "@/assets/kap-saloon-realistic.jpg";
+import kebabImage from "@/assets/kebab-realistic.jpg";
 
 const Index = () => {
   const scrollToSection = (sectionId: string) => {
@@ -15,98 +18,159 @@ const Index = () => {
   };
 
   const menuData = {
-    principal: [
+    burgers: [
+      {
+        name: "Burger Classique",
+        description: "Steak haché, cheddar, salade, tomate, oignons, sauce maison",
+        price: "5,50€",
+        image: burgerImage
+      },
+      {
+        name: "Burger Ch'ti",
+        description: "Steak haché, maroilles du Nord, oignons frits dorés, sauce spéciale",
+        price: "6,50€",
+        image: burgerImage
+      },
+      {
+        name: "Double Burger",
+        description: "Double steak haché, double fromage, salade, tomate, sauce burger",
+        price: "7,50€",
+        image: burgerImage
+      },
+      {
+        name: "Chicken Burger",
+        description: "Filet de poulet pané croustillant, salade, tomate, sauce blanche",
+        price: "6,00€",
+        image: burgerImage
+      }
+    ],
+    kebabs: [
+      {
+        name: "Kebab Classique",
+        description: "Viande d'agneau marinée, pain pita, crudités, sauce blanche ou harissa",
+        price: "6,00€",
+        image: kebabImage
+      },
+      {
+        name: "Kebab Bergues",
+        description: "Viande d'agneau, pain pita grillé, crudités fraîches, sauce maison",
+        price: "6,50€",
+        image: kebabImage
+      },
+      {
+        name: "Assiette Kebab",
+        description: "Viande grillée, frites belges, salade composée, sauce au choix",
+        price: "8,50€",
+        image: kebabImage
+      }
+    ],
+    tacos: [
+      {
+        name: "Tacos Simple",
+        description: "Tortilla grillée, viande au choix, fromage fondu, crudités",
+        price: "6,00€",
+        image: tacosImage
+      },
       {
         name: "Tacos Maison",
-        description: "Tortilla grillée garnie de viande, crudités fraîches, fromage fondu et nos sauces maison",
+        description: "Tortilla grillée, double viande, fromage, crudités, sauces maison",
         price: "8,50€",
         image: tacosImage
       },
       {
-        name: "Burger Ch'ti",
-        description: "Pain artisanal, steak haché 100% pur bœuf, cheddar, crudités et sauce spéciale",
-        price: "9,00€",
-        image: burgerImage
-      },
-      {
-        name: "Kebab Bergues",
-        description: "Viande d'agneau marinée, pain pita frais, crudités et sauce blanche ou harissa",
-        price: "7,50€",
-        image: kebabImage
-      },
-      {
-        name: "Sandwich Jambon-Beurre",
-        description: "Pain de campagne, jambon blanc de qualité, beurre doux des Flandres",
-        price: "4,50€"
+        name: "Tacos XL",
+        description: "Grande tortilla, triple garniture, fromage généreux, crudités fraîches",
+        price: "10,00€",
+        image: tacosImage
       }
     ],
+    sandwichs: [
+      {
+        name: "Sandwich Jambon-Beurre",
+        description: "Pain de campagne frais, jambon blanc de qualité, beurre doux des Flandres",
+        price: "4,50€"
+      },
+      {
+        name: "Sandwich Poulet",
+        description: "Pain baguette, escalope de poulet grillée, salade, tomate, mayonnaise",
+        price: "5,50€"
+      },
+      {
+        name: "Croque-Monsieur",
+        description: "Pain de mie, jambon, fromage gratiné, servi chaud",
+        price: "5,00€"
+      }
+    ],
+    kapSaloon: {
+      name: "Kap Saloon",
+      description: "Notre spécialité ! Base de frites belges dorées, fromage fondu généreux, viande au choix, crudités fraîches",
+      price: "à partir de 6,50€",
+      image: kapSaloonImage,
+      variants: ["Poulet", "Kebab", "Steak haché", "Merguez"]
+    },
     accompagnements: [
       {
         name: "Frites Belges Maison",
-        description: "Nos fameuses frites à double cuisson, origine Belgique, croustillantes à l'extérieur et fondantes à l'intérieur",
-        price: "3,50€"
+        description: "Double cuisson traditionnelle, origine Belgique (déjà incluses dans les menus)",
+        price: "3,50€",
+        image: fritesImage
       },
       {
-        name: "Salade Kebab",
-        description: "Salade fraîche, tomates, concombres, oignons rouges et vinaigrette maison",
-        price: "4,00€"
-      },
-      {
-        name: "Kap Saloon",
-        description: "Mix de légumes frais et sauce cocktail, parfait accompagnement ch'ti",
-        price: "3,00€"
+        name: "Salade de Viandes",
+        description: "Mélange de viandes grillées, salade verte, tomates, concombres",
+        price: "5,00€"
       }
     ],
     extras: [
       {
-        name: "Mini Burger Enfant",
-        description: "Petit burger adapté aux enfants avec frites et boisson",
-        price: "6,50€"
+        name: "Mini Burger",
+        description: "Format enfant ou en-cas, steak, fromage, pain moelleux",
+        price: "3,00€"
       },
       {
-        name: "Bonbons pour les p'tits",
-        description: "Sélection de bonbons du Nord pour faire plaisir aux enfants",
-        price: "1,50€"
+        name: "Bonbons",
+        description: "Sélection de bonbons du Nord pour les enfants",
+        price: "Gratuit pour les enfants"
       },
       {
-        name: "Desserts du jour",
-        description: "Tiramisu, mousse au chocolat ou tarte du jour",
+        name: "Tiramisus",
+        description: "Dessert italien fait maison, café et mascarpone",
         price: "3,50€"
       },
       {
         name: "Boissons",
-        description: "Coca, Fanta, Sprite, Eau, Café, Thé",
-        price: "2,50€"
+        description: "Coca, Fanta, Sprite, Eau, Energy drinks et softs",
+        price: "à partir de 1,50€"
       }
     ]
   };
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Header Navigation */}
-      <header className="fixed top-0 w-full bg-background/95 backdrop-blur-md border-b border-border z-50 shadow-card">
+      {/* Header Navigation avec nouveau gradient */}
+      <header className="fixed top-0 w-full header-gradient backdrop-blur-md border-b border-border z-50 shadow-card">
         <nav className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2">
-              <h1 className="text-2xl font-bold text-primary">SNACK BERGUES</h1>
-              <span className="text-muted-foreground">•</span>
-              <span className="text-sm text-muted-foreground font-medium">Frites Belges</span>
+              <h1 className="text-2xl font-bold text-white">SNACK BERGUES</h1>
+              <span className="text-white/70">•</span>
+              <span className="text-sm text-white/80 font-medium">Chez nous, on sert le Nord dans chaque bouchée !</span>
             </div>
             <div className="hidden md:flex items-center space-x-6">
-              <button onClick={() => scrollToSection('accueil')} className="text-foreground hover:text-primary transition-smooth">Accueil</button>
-              <button onClick={() => scrollToSection('menu')} className="text-foreground hover:text-primary transition-smooth">Menu</button>
-              <button onClick={() => scrollToSection('frites')} className="text-foreground hover:text-primary transition-smooth">Nos Frites</button>
-              <button onClick={() => scrollToSection('contact')} className="text-foreground hover:text-primary transition-smooth">Contact</button>
+              <button onClick={() => scrollToSection('accueil')} className="text-white hover:text-golden transition-smooth">Accueil</button>
+              <button onClick={() => scrollToSection('menu')} className="text-white hover:text-golden transition-smooth">Menu</button>
+              <button onClick={() => scrollToSection('frites')} className="text-white hover:text-golden transition-smooth">Nos Frites</button>
+              <button onClick={() => scrollToSection('contact')} className="text-white hover:text-golden transition-smooth">Contact</button>
               <Button variant="cta" size="sm">
                 <Phone className="w-4 h-4 mr-2" />
-                Commander
+                07 67 90 17 41
               </Button>
             </div>
           </div>
         </nav>
       </header>
 
-      {/* Hero Section */}
+      {/* Hero Section avec Slider */}
       <section id="accueil" className="relative pt-20 hero-gradient min-h-screen flex items-center">
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/60" />
         <div className="container mx-auto px-6 relative z-10">
@@ -117,17 +181,18 @@ const Index = () => {
                   SNACK
                   <span className="block text-golden">BERGUES</span>
                 </h1>
-                <p className="text-xl md:text-2xl opacity-90">
-                  Venez goûter la vraie frite belge à Bergues !
+                <p className="text-xl md:text-2xl text-golden font-semibold">
+                  "Chez nous, on sert le Nord dans chaque bouchée !"
                 </p>
-                <p className="text-lg opacity-80 max-w-lg">
-                  Dans notre snack convivial, découvrez nos spécialités : frites belges à double cuisson, tacos savoureux, burgers généreux et kebabs authentiques. Une ambiance ch'ti et des saveurs qui raviront toute la famille !
+                <p className="text-lg opacity-90 max-w-lg">
+                  Comme dans le film "Bienvenue chez les Ch'tis", découvrez l'authenticité du Nord à Bergues ! 
+                  Frites belges à double cuisson, spécialités généreuses et accueil chaleureux vous attendent.
                 </p>
               </div>
               
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button variant="hero" size="xl" onClick={() => scrollToSection('menu')}>
-                  Découvrir le menu
+                  Découvrir nos spécialités
                 </Button>
                 <Button variant="outline" size="xl" className="border-white text-white hover:bg-white hover:text-primary">
                   <MapPin className="w-5 h-5 mr-2" />
@@ -141,17 +206,12 @@ const Index = () => {
                     <Star key={i} className="w-5 h-5 fill-golden text-golden" />
                   ))}
                 </div>
-                <span className="text-white/90 font-medium">Apprécié par nos premiers clients</span>
+                <span className="text-white/90 font-medium">4.8/5 • Plus de 47 avis clients</span>
               </div>
             </div>
             
             <div className="relative">
-              <div className="absolute -inset-4 bg-gradient-to-r from-primary/20 to-golden/20 rounded-3xl blur-2xl" />
-              <img 
-                src={heroImage} 
-                alt="Frites belges dorées SNACK BERGUES" 
-                className="relative w-full rounded-2xl shadow-2xl transform rotate-2 hover:rotate-0 transition-bounce"
-              />
+              <HeroSlider onOrderClick={() => scrollToSection('contact')} />
             </div>
           </div>
         </div>
@@ -171,15 +231,15 @@ const Index = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-8">
               <Card className="p-6 text-center shadow-card hover:shadow-elegant transition-smooth">
                 <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Star className="w-8 h-8 text-primary" />
+                  <ChefHat className="w-8 h-8 text-primary" />
                 </div>
                 <h3 className="font-bold text-lg mb-2">Qualité Authentique</h3>
-                <p className="text-muted-foreground">Frites belges, viandes sélectionnées et produits frais du terroir</p>
+                <p className="text-muted-foreground">Frites belges traditionnelles, viandes sélectionnées et produits frais du terroir</p>
               </Card>
               
               <Card className="p-6 text-center shadow-card hover:shadow-elegant transition-smooth">
                 <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Clock className="w-8 h-8 text-primary" />
+                  <Zap className="w-8 h-8 text-primary" />
                 </div>
                 <h3 className="font-bold text-lg mb-2">Service Rapide</h3>
                 <p className="text-muted-foreground">Commandes préparées rapidement sans compromis sur la qualité</p>
@@ -187,10 +247,10 @@ const Index = () => {
               
               <Card className="p-6 text-center shadow-card hover:shadow-elegant transition-smooth">
                 <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <MapPin className="w-8 h-8 text-primary" />
+                  <Heart className="w-8 h-8 text-primary" />
                 </div>
                 <h3 className="font-bold text-lg mb-2">Cœur de Bergues</h3>
-                <p className="text-muted-foreground">Idéalement situé rue Anglaise, à deux pas du centre historique</p>
+                <p className="text-muted-foreground">Au cœur de la ville Ch'ti, à deux pas du centre historique</p>
               </Card>
             </div>
           </div>
@@ -206,26 +266,122 @@ const Index = () => {
           </div>
 
           <div className="space-y-16">
-            {/* Plats Principaux */}
-            <div className="menu-category">
-              <h3 className="text-3xl font-bold text-foreground mb-8 text-center">Plats Principaux</h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {menuData.principal.map((item, index) => (
-                  <div key={index} className="food-card p-6 group">
-                    {item.image && (
-                      <div className="mb-4 overflow-hidden rounded-xl">
-                        <img 
-                          src={item.image} 
-                          alt={item.name}
-                          className="w-full h-48 object-cover transition-smooth group-hover:scale-110"
-                        />
+            {/* Kap Saloon - Spécialité en vedette */}
+            <div className="menu-category bg-gradient-to-br from-primary/5 to-golden/5 border-2 border-primary/20">
+              <div className="text-center mb-8">
+                <h3 className="text-4xl font-bold text-primary mb-4">🌟 KAP SALOON - Notre Signature 🌟</h3>
+                <p className="text-xl text-muted-foreground">La spécialité qui fait notre réputation !</p>
+              </div>
+              <div className="max-w-4xl mx-auto">
+                <div className="food-card p-8 group">
+                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div className="space-y-6">
+                      <h4 className="text-3xl font-bold text-foreground">{menuData.kapSaloon.name}</h4>
+                      <p className="text-xl font-bold text-primary">{menuData.kapSaloon.price}</p>
+                      <p className="text-lg text-muted-foreground leading-relaxed">{menuData.kapSaloon.description}</p>
+                      <div className="space-y-3">
+                        <p className="font-semibold text-foreground">Choix de viandes :</p>
+                        <div className="flex flex-wrap gap-2">
+                          {menuData.kapSaloon.variants.map((variant, i) => (
+                            <span key={i} className="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">
+                              {variant}
+                            </span>
+                          ))}
+                        </div>
                       </div>
-                    )}
+                    </div>
+                    <div className="overflow-hidden rounded-xl">
+                      <img 
+                        src={menuData.kapSaloon.image} 
+                        alt={menuData.kapSaloon.name}
+                        className="w-full h-64 object-cover transition-smooth group-hover:scale-110"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Burgers */}
+            <div className="menu-category">
+              <h3 className="text-3xl font-bold text-foreground mb-8 text-center">🍔 Burgers</h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {menuData.burgers.map((item, index) => (
+                  <div key={index} className="food-card p-6 group">
+                    <div className="mb-4 overflow-hidden rounded-xl">
+                      <img 
+                        src={item.image} 
+                        alt={item.name}
+                        className="w-full h-48 object-cover transition-smooth group-hover:scale-110"
+                      />
+                    </div>
                     <div className="flex justify-between items-start mb-2">
                       <h4 className="font-bold text-xl text-foreground">{item.name}</h4>
                       <span className="font-bold text-xl text-primary ml-4">{item.price}</span>
                     </div>
                     <p className="text-muted-foreground leading-relaxed">{item.description}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Kebabs */}
+            <div className="menu-category">
+              <h3 className="text-3xl font-bold text-foreground mb-8 text-center">🥙 Kebabs</h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {menuData.kebabs.map((item, index) => (
+                  <div key={index} className="food-card p-6 group">
+                    <div className="mb-4 overflow-hidden rounded-xl">
+                      <img 
+                        src={item.image} 
+                        alt={item.name}
+                        className="w-full h-48 object-cover transition-smooth group-hover:scale-110"
+                      />
+                    </div>
+                    <div className="flex justify-between items-start mb-2">
+                      <h4 className="font-bold text-lg text-foreground">{item.name}</h4>
+                      <span className="font-bold text-lg text-primary ml-4">{item.price}</span>
+                    </div>
+                    <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Tacos */}
+            <div className="menu-category">
+              <h3 className="text-3xl font-bold text-foreground mb-8 text-center">🌮 Tacos</h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {menuData.tacos.map((item, index) => (
+                  <div key={index} className="food-card p-6 group">
+                    <div className="mb-4 overflow-hidden rounded-xl">
+                      <img 
+                        src={item.image} 
+                        alt={item.name}
+                        className="w-full h-48 object-cover transition-smooth group-hover:scale-110"
+                      />
+                    </div>
+                    <div className="flex justify-between items-start mb-2">
+                      <h4 className="font-bold text-lg text-foreground">{item.name}</h4>
+                      <span className="font-bold text-lg text-primary ml-4">{item.price}</span>
+                    </div>
+                    <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Sandwichs */}
+            <div className="menu-category">
+              <h3 className="text-3xl font-bold text-foreground mb-8 text-center">🥪 Sandwichs</h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {menuData.sandwichs.map((item, index) => (
+                  <div key={index} className="food-card p-6">
+                    <div className="flex justify-between items-start mb-2">
+                      <h4 className="font-bold text-lg text-foreground">{item.name}</h4>
+                      <span className="font-bold text-lg text-primary ml-4">{item.price}</span>
+                    </div>
+                    <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
                   </div>
                 ))}
               </div>
@@ -266,6 +422,9 @@ const Index = () => {
         </div>
       </section>
 
+      {/* Avis Clients */}
+      <CustomerReviews />
+
       {/* Frites Highlight Section */}
       <section id="frites" className="py-20 hero-gradient relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-black/70" />
@@ -302,7 +461,7 @@ const Index = () => {
               <div className="relative">
                 <div className="absolute -inset-4 bg-golden/20 rounded-full blur-3xl" />
                 <img 
-                  src={heroImage} 
+                  src={fritesImage} 
                   alt="Frites belges SNACK BERGUES" 
                   className="relative w-full rounded-2xl shadow-2xl"
                 />
@@ -352,8 +511,8 @@ const Index = () => {
                       <Phone className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
                       <div>
                         <p className="font-semibold text-foreground">Téléphone</p>
-                        <a href="tel:+33328123456" className="text-xl font-bold text-primary hover:underline">
-                          03 28 12 34 56
+                        <a href="tel:+33767901741" className="text-xl font-bold text-primary hover:underline">
+                          07 67 90 17 41
                         </a>
                         <p className="text-muted-foreground text-sm">Commandes par téléphone</p>
                       </div>
@@ -364,9 +523,9 @@ const Index = () => {
                       <div>
                         <p className="font-semibold text-foreground">Horaires d'ouverture</p>
                         <div className="text-muted-foreground space-y-1">
-                          <p>Lundi - Dimanche : 11h30 - 14h30</p>
-                          <p>Soir : 18h00 - 22h00</p>
-                          <p className="text-sm text-primary">Ouvert tous les jours</p>
+                          <p>Lundi à samedi : 11h - 14h et 18h - 22h</p>
+                          <p>Dimanche : 18h - 22h uniquement</p>
+                          <p className="text-sm text-primary">Fermé dimanche midi</p>
                         </div>
                       </div>
                     </div>
@@ -375,10 +534,7 @@ const Index = () => {
                   <div className="mt-8 space-y-4">
                     <Button variant="cta" size="lg" className="w-full">
                       <Phone className="w-5 h-5 mr-2" />
-                      Appeler pour commander
-                    </Button>
-                    <Button variant="outline" size="lg" className="w-full">
-                      WhatsApp : 06 12 34 56 78
+                      Appeler : 07 67 90 17 41
                     </Button>
                   </div>
                 </Card>
