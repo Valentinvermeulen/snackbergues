@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ContactForm } from "@/components/ContactForm";
-import { Phone, MapPin, Clock, Star } from "lucide-react";
+import { Phone, MapPin, Clock, Star, Facebook, Instagram, MessageCircle } from "lucide-react";
 import heroImage from "@/assets/hero-frites-belges.jpg";
 import tacosImage from "@/assets/tacos.jpg";
 import burgerImage from "@/assets/burger.jpg";
@@ -397,24 +397,65 @@ const Index = () => {
       {/* Footer */}
       <footer className="bg-secondary text-secondary-foreground py-12">
         <div className="container mx-auto px-6">
-          <div className="text-center space-y-6">
+          <div className="text-center space-y-8">
             <div>
               <h3 className="text-2xl font-bold text-primary mb-2">SNACK BERGUES</h3>
+              <p className="text-lg text-golden font-medium mb-2">
+                Frites belges maison à Bergues — le goût du Nord dans chaque bouchée
+              </p>
               <p className="text-muted-foreground">
-                Frites belges authentiques • Restauration rapide de qualité • Bergues (59380)
+                Restauration rapide de qualité • Spécialités Ch'ti authentiques
               </p>
             </div>
+
+            {/* Réseaux sociaux */}
+            <div className="flex justify-center items-center space-x-6">
+              <a 
+                href="https://facebook.com/snackbergues" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="w-12 h-12 bg-primary/10 hover:bg-primary/20 rounded-full flex items-center justify-center transition-smooth group"
+                aria-label="Facebook"
+              >
+                <Facebook className="w-6 h-6 text-primary group-hover:scale-110 transition-smooth" />
+              </a>
+              <a 
+                href="https://instagram.com/snackbergues" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="w-12 h-12 bg-primary/10 hover:bg-primary/20 rounded-full flex items-center justify-center transition-smooth group"
+                aria-label="Instagram"
+              >
+                <Instagram className="w-6 h-6 text-primary group-hover:scale-110 transition-smooth" />
+              </a>
+              <a 
+                href="https://snapchat.com/add/snackbergues" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="w-12 h-12 bg-primary/10 hover:bg-primary/20 rounded-full flex items-center justify-center transition-smooth group"
+                aria-label="Snapchat"
+              >
+                <MessageCircle className="w-6 h-6 text-primary group-hover:scale-110 transition-smooth" />
+              </a>
+            </div>
             
-            <div className="flex flex-col sm:flex-row justify-center items-center space-y-2 sm:space-y-0 sm:space-x-8 text-sm">
-              <p>© 2024 SNACK BERGUES - Tous droits réservés</p>
-              <p>13 Rue Anglaise, 59380 Bergues</p>
-              <p>Tél. : 03 28 12 34 56</p>
+            <div className="space-y-4">
+              <div className="flex flex-col sm:flex-row justify-center items-center space-y-2 sm:space-y-0 sm:space-x-8 text-sm">
+                <p>© SNACK BERGUES 2025. Tous droits réservés.</p>
+                <p>13 Rue Anglaise, 59380 Bergues</p>
+                <a 
+                  href="tel:+33767901741" 
+                  className="text-primary font-semibold hover:underline transition-smooth"
+                >
+                  📞 07 67 90 17 41
+                </a>
+              </div>
             </div>
 
             <div className="pt-6 border-t border-border/20">
               <p className="text-sm text-muted-foreground">
-                🍟 Venez goûter la vraie frite belge à Bergues ! 
-                <span className="text-primary font-semibold"> Spécialité Ch'ti depuis l'ouverture</span>
+                🍟 La vraie frite belge vous attend à Bergues ! 
+                <span className="text-primary font-semibold"> Tradition Ch'ti • Double cuisson authentique</span>
               </p>
             </div>
           </div>
