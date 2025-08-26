@@ -3,7 +3,11 @@ import { Card } from "@/components/ui/card";
 import { ContactForm } from "@/components/ContactForm";
 import HeroSlider from "@/components/HeroSlider";
 import CustomerReviews from "@/components/CustomerReviews";
-import { Phone, MapPin, Clock, Star, Facebook, Instagram, MessageCircle, ChefHat, Zap, Heart } from "lucide-react";
+import { GoogleReviews } from "@/components/GoogleReviews";
+import { MapSection } from "@/components/MapSection";
+import { MobileMenu } from "@/components/MobileMenu";
+import { Phone, MapPin, Clock, Star, ChefHat, Zap, Heart } from "lucide-react";
+import { FaFacebook, FaInstagram, FaSnapchat } from "react-icons/fa";
 import fritesImage from "@/assets/frites-belges-realistic.jpg";
 import burgerImage from "@/assets/burger-chti-realistic.jpg";
 import tacosImage from "@/assets/tacos-realistic.jpg";
@@ -84,6 +88,13 @@ const Index = () => {
         image: tacosImage
       }
     ],
+    tacosSpecialite: {
+      name: "Tacos Bergues Spécial",
+      description: "Notre spécialité tacos ! Triple garniture généreuse, fromage raclette fondu, crudités du Nord, sauces maison",
+      price: "à partir de 8,50€",
+      image: tacosImage,
+      variants: ["Poulet Ch'ti", "Kebab", "Steak haché", "Merguez épicée"]
+    },
     sandwichs: [
       {
         name: "Sandwich Jambon-Beurre",
@@ -149,12 +160,12 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       {/* Header Navigation avec nouveau gradient */}
       <header className="fixed top-0 w-full header-gradient backdrop-blur-md border-b border-border z-50 shadow-card">
-        <nav className="container mx-auto px-6 py-4">
+        <nav className="container mx-auto px-4 sm:px-6 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2">
-              <h1 className="text-2xl font-bold text-white">SNACK BERGUES</h1>
-              <span className="text-white/70">•</span>
-              <span className="text-sm text-white/80 font-medium">Chez nous, on sert le Nord dans chaque bouchée !</span>
+              <h1 className="text-xl sm:text-2xl font-bold text-white">SNACK BERGUES</h1>
+              <span className="hidden sm:inline text-white/70">•</span>
+              <span className="hidden sm:inline text-sm text-white/80 font-medium">un goût unique</span>
             </div>
             <div className="hidden md:flex items-center space-x-6">
               <button onClick={() => scrollToSection('accueil')} className="text-white hover:text-golden transition-smooth">Accueil</button>
@@ -163,55 +174,64 @@ const Index = () => {
               <button onClick={() => scrollToSection('contact')} className="text-white hover:text-golden transition-smooth">Contact</button>
               <Button variant="cta" size="sm">
                 <Phone className="w-4 h-4 mr-2" />
-                07 67 90 17 41
+                09 52 91 55 71
               </Button>
             </div>
+            <MobileMenu onNavigate={scrollToSection} />
           </div>
         </nav>
       </header>
 
-      {/* Hero Section avec Slider */}
+      {/* Hero Section Réorganisé */}
       <section id="accueil" className="relative pt-20 hero-gradient min-h-screen flex items-center">
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/60" />
-        <div className="container mx-auto px-6 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="text-white space-y-8">
+        <div className="container mx-auto px-4 sm:px-6 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+            {/* Contenu principal */}
+            <div className="lg:col-span-2 text-white space-y-6">
               <div className="space-y-4">
-                <h1 className="text-5xl md:text-6xl font-bold leading-tight">
+                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
                   SNACK
                   <span className="block text-golden">BERGUES</span>
                 </h1>
-                <p className="text-xl md:text-2xl text-golden font-semibold">
+                <p className="text-lg sm:text-xl lg:text-2xl text-golden font-semibold">
                   "Chez nous, on sert le Nord dans chaque bouchée !"
                 </p>
-                <p className="text-lg opacity-90 max-w-lg">
+                <p className="text-base sm:text-lg opacity-90 max-w-2xl">
                   Comme dans le film "Bienvenue chez les Ch'tis", découvrez l'authenticité du Nord à Bergues ! 
                   Frites belges à double cuisson, spécialités généreuses et accueil chaleureux vous attendent.
                 </p>
               </div>
               
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Button variant="hero" size="xl" onClick={() => scrollToSection('menu')}>
-                  Découvrir nos spécialités
+              {/* CTA principal très visible */}
+              <div className="space-y-4">
+                <Button 
+                  variant="hero" 
+                  size="xl" 
+                  className="w-full sm:w-auto text-xl py-6 px-8 animate-pulse"
+                  onClick={() => window.open('tel:+33952915571', '_self')}
+                >
+                  <Phone className="w-6 h-6 mr-3" />
+                  Appelez maintenant : 09 52 91 55 71
                 </Button>
-                <Button variant="outline" size="xl" className="border-white text-white hover:bg-white hover:text-primary">
-                  <MapPin className="w-5 h-5 mr-2" />
-                  13 Rue Anglaise, Bergues
-                </Button>
-              </div>
-              
-              <div className="flex items-center space-x-6 pt-4">
-                <div className="flex items-center space-x-1">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 fill-golden text-golden" />
-                  ))}
+                
+                <div className="flex flex-col sm:flex-row gap-3">
+                  <Button variant="cta" size="lg" onClick={() => scrollToSection('menu')}>
+                    Découvrir nos spécialités
+                  </Button>
                 </div>
-                <span className="text-white/90 font-medium">4.8/5 • Plus de 47 avis clients</span>
+              </div>
+
+              {/* Slider des spécialités */}
+              <div className="relative">
+                <HeroSlider onOrderClick={() => scrollToSection('contact')} />
               </div>
             </div>
             
-            <div className="relative">
-              <HeroSlider onOrderClick={() => scrollToSection('contact')} />
+            {/* Sidebar avec avis Google et carte */}
+            <div className="space-y-6">
+              <GoogleReviews />
+              <MapSection />
             </div>
           </div>
         </div>
@@ -266,41 +286,81 @@ const Index = () => {
           </div>
 
           <div className="space-y-16">
-            {/* Kap Saloon - Spécialité en vedette */}
-            <div className="menu-category bg-gradient-to-br from-primary/5 to-golden/5 border-2 border-primary/20">
-              <div className="text-center mb-8">
-                <h3 className="text-4xl font-bold text-primary mb-4">🌟 KAP SALOON - Notre Signature 🌟</h3>
-                <p className="text-xl text-muted-foreground">La spécialité qui fait notre réputation !</p>
-              </div>
-              <div className="max-w-4xl mx-auto">
-                <div className="food-card p-8 group">
-                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-                    <div className="space-y-6">
-                      <h4 className="text-3xl font-bold text-foreground">{menuData.kapSaloon.name}</h4>
-                      <p className="text-xl font-bold text-primary">{menuData.kapSaloon.price}</p>
-                      <p className="text-lg text-muted-foreground leading-relaxed">{menuData.kapSaloon.description}</p>
-                      <div className="space-y-3">
-                        <p className="font-semibold text-foreground">Choix de viandes :</p>
-                        <div className="flex flex-wrap gap-2">
-                          {menuData.kapSaloon.variants.map((variant, i) => (
-                            <span key={i} className="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">
-                              {variant}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
+            {/* Spécialités en vedette */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+              {/* Kap Saloon */}
+              <div className="menu-category bg-gradient-to-br from-primary/5 to-golden/5 border-2 border-primary/20">
+                <div className="text-center mb-6">
+                  <h3 className="text-2xl sm:text-3xl font-bold text-primary mb-2">🌟 KAP SALOON</h3>
+                  <p className="text-lg text-muted-foreground">Notre signature !</p>
+                </div>
+                <div className="food-card p-6 group">
+                  <div className="space-y-4">
                     <div className="overflow-hidden rounded-xl">
                       <img 
                         src={menuData.kapSaloon.image} 
                         alt={menuData.kapSaloon.name}
-                        className="w-full h-64 object-cover transition-smooth group-hover:scale-110"
+                        className="w-full h-48 object-cover transition-smooth group-hover:scale-110"
                       />
+                    </div>
+                    <div className="space-y-3">
+                      <div className="flex justify-between items-start">
+                        <h4 className="text-xl font-bold text-foreground">{menuData.kapSaloon.name}</h4>
+                        <span className="text-lg font-bold text-primary">{menuData.kapSaloon.price}</span>
+                      </div>
+                      <p className="text-muted-foreground text-sm leading-relaxed">{menuData.kapSaloon.description}</p>
+                      <div className="flex flex-wrap gap-1">
+                        {menuData.kapSaloon.variants.map((variant, i) => (
+                          <span key={i} className="bg-primary/10 text-primary px-2 py-1 rounded-full text-xs font-medium">
+                            {variant}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Tacos Spécialité */}
+              <div className="menu-category bg-gradient-to-br from-golden/5 to-primary/5 border-2 border-golden/20">
+                <div className="text-center mb-6">
+                  <h3 className="text-2xl sm:text-3xl font-bold text-golden mb-2">🌮 TACOS BERGUES</h3>
+                  <p className="text-lg text-muted-foreground">Généreux à souhait !</p>
+                </div>
+                <div className="food-card p-6 group">
+                  <div className="space-y-4">
+                    <div className="overflow-hidden rounded-xl">
+                      <img 
+                        src={menuData.tacosSpecialite.image} 
+                        alt={menuData.tacosSpecialite.name}
+                        className="w-full h-48 object-cover transition-smooth group-hover:scale-110"
+                      />
+                    </div>
+                    <div className="space-y-3">
+                      <div className="flex justify-between items-start">
+                        <h4 className="text-xl font-bold text-foreground">{menuData.tacosSpecialite.name}</h4>
+                        <span className="text-lg font-bold text-golden">{menuData.tacosSpecialite.price}</span>
+                      </div>
+                      <p className="text-muted-foreground text-sm leading-relaxed">{menuData.tacosSpecialite.description}</p>
+                      <div className="flex flex-wrap gap-1">
+                        {menuData.tacosSpecialite.variants.map((variant, i) => (
+                          <span key={i} className="bg-golden/10 text-golden px-2 py-1 rounded-full text-xs font-medium">
+                            {variant}
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
+
+            {/* Menu complet */}
+            <div className="space-y-12">
+              <div className="text-center">
+                <h3 className="text-3xl font-bold text-foreground mb-4">Menu Complet</h3>
+                <p className="text-muted-foreground">Toutes nos spécialités préparées avec passion</p>
+              </div>
 
             {/* Burgers */}
             <div className="menu-category">
@@ -418,6 +478,7 @@ const Index = () => {
                 ))}
               </div>
             </div>
+            </div>
           </div>
         </div>
       </section>
@@ -511,8 +572,8 @@ const Index = () => {
                       <Phone className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
                       <div>
                         <p className="font-semibold text-foreground">Téléphone</p>
-                        <a href="tel:+33767901741" className="text-xl font-bold text-primary hover:underline">
-                          07 67 90 17 41
+                        <a href="tel:+33952915571" className="text-xl font-bold text-primary hover:underline">
+                          09 52 91 55 71
                         </a>
                         <p className="text-muted-foreground text-sm">Commandes par téléphone</p>
                       </div>
@@ -534,7 +595,7 @@ const Index = () => {
                   <div className="mt-8 space-y-4">
                     <Button variant="cta" size="lg" className="w-full">
                       <Phone className="w-5 h-5 mr-2" />
-                      Appeler : 07 67 90 17 41
+                      Appeler : 09 52 91 55 71
                     </Button>
                   </div>
                 </Card>
@@ -565,33 +626,33 @@ const Index = () => {
             </div>
 
             {/* Réseaux sociaux */}
-            <div className="flex justify-center items-center space-x-6">
+            <div className="flex justify-center space-x-6">
               <a 
                 href="https://facebook.com/snackbergues" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="w-12 h-12 bg-primary/10 hover:bg-primary/20 rounded-full flex items-center justify-center transition-smooth group"
+                className="w-14 h-14 bg-gradient-to-br from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 rounded-full flex items-center justify-center transition-smooth group shadow-lg hover:shadow-xl"
                 aria-label="Facebook"
               >
-                <Facebook className="w-6 h-6 text-primary group-hover:scale-110 transition-smooth" />
+                <FaFacebook className="w-7 h-7 text-white group-hover:scale-110 transition-smooth" />
               </a>
               <a 
                 href="https://instagram.com/snackbergues" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="w-12 h-12 bg-primary/10 hover:bg-primary/20 rounded-full flex items-center justify-center transition-smooth group"
+                className="w-14 h-14 bg-gradient-to-br from-pink-500 via-red-500 to-yellow-500 hover:from-pink-600 hover:via-red-600 hover:to-yellow-600 rounded-full flex items-center justify-center transition-smooth group shadow-lg hover:shadow-xl"
                 aria-label="Instagram"
               >
-                <Instagram className="w-6 h-6 text-primary group-hover:scale-110 transition-smooth" />
+                <FaInstagram className="w-7 h-7 text-white group-hover:scale-110 transition-smooth" />
               </a>
               <a 
                 href="https://snapchat.com/add/snackbergues" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="w-12 h-12 bg-primary/10 hover:bg-primary/20 rounded-full flex items-center justify-center transition-smooth group"
+                className="w-14 h-14 bg-gradient-to-br from-yellow-400 to-yellow-500 hover:from-yellow-500 hover:to-yellow-600 rounded-full flex items-center justify-center transition-smooth group shadow-lg hover:shadow-xl"
                 aria-label="Snapchat"
               >
-                <MessageCircle className="w-6 h-6 text-primary group-hover:scale-110 transition-smooth" />
+                <FaSnapchat className="w-7 h-7 text-white group-hover:scale-110 transition-smooth" />
               </a>
             </div>
             
@@ -600,10 +661,10 @@ const Index = () => {
                 <p>© SNACK BERGUES 2025. Tous droits réservés.</p>
                 <p>13 Rue Anglaise, 59380 Bergues</p>
                 <a 
-                  href="tel:+33767901741" 
+                  href="tel:+33952915571" 
                   className="text-primary font-semibold hover:underline transition-smooth"
                 >
-                  📞 07 67 90 17 41
+                  📞 09 52 91 55 71
                 </a>
               </div>
             </div>

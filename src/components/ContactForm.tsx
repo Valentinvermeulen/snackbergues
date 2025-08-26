@@ -6,8 +6,8 @@ import { Card } from "@/components/ui/card";
 
 export const ContactForm = () => {
   return (
-    <Card className="p-8 shadow-elegant">
-      <form className="space-y-6">
+    <Card className="p-6 sm:p-8 shadow-elegant">
+      <form className="space-y-4 sm:space-y-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
             <Label htmlFor="name" className="text-sm font-semibold">Nom *</Label>
@@ -50,14 +50,19 @@ export const ContactForm = () => {
           />
         </div>
         
-        <Button 
-          type="submit" 
-          variant="cta" 
-          size="lg" 
-          className="w-full"
-        >
-          Envoyer ma commande
-        </Button>
+        <div className="space-y-3">
+          <Button 
+            type="submit" 
+            variant="cta" 
+            size="lg" 
+            className="w-full"
+          >
+            Envoyer ma commande
+          </Button>
+          <p className="text-center text-sm text-muted-foreground">
+            Ou appelez directement : <a href="tel:+33952915571" className="text-primary font-semibold hover:underline">09 52 91 55 71</a>
+          </p>
+        </div>
       </form>
     </Card>
   );
