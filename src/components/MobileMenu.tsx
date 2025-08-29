@@ -40,6 +40,12 @@ export const MobileMenu = ({ onNavigate }: MobileMenuProps) => {
               Menu
             </button>
             <button 
+              onClick={() => handleNavigate('tacos')} 
+              className="block w-full text-left text-white hover:text-golden py-3 px-4 rounded-lg hover:bg-white/10 transition-smooth"
+            >
+              Nos Tacos
+            </button>
+            <button 
               onClick={() => handleNavigate('frites')} 
               className="block w-full text-left text-white hover:text-golden py-3 px-4 rounded-lg hover:bg-white/10 transition-smooth"
             >
@@ -52,10 +58,12 @@ export const MobileMenu = ({ onNavigate }: MobileMenuProps) => {
               Contact
             </button>
             <div className="pt-2 border-t border-border/20">
-              <Button variant="cta" size="sm" className="w-full">
-                <Phone className="w-4 h-4 mr-2" />
+              <a 
+                href="tel:+33952915571" 
+                className="block w-full text-center text-white bg-primary hover:bg-primary/90 py-3 px-4 rounded-lg font-medium transition-smooth"
+              >
                 09 52 91 55 71
-              </Button>
+              </a>
             </div>
           </div>
         </div>

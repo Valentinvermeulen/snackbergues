@@ -58,7 +58,7 @@ export const GoogleReviews = () => {
             <Star key={i} className="w-5 h-5 fill-golden text-golden" />
           ))}
         </div>
-        <p className="text-white/90 font-semibold text-lg">{averageRating}/5 • {reviews.length} avis Google</p>
+        <p className="text-white/90 font-semibold text-lg">{averageRating}/5 Google</p>
       </div>
 
       <Card className="p-6 bg-white/10 backdrop-blur-sm border-white/20 text-white min-h-[180px] relative overflow-hidden">

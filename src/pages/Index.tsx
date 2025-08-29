@@ -6,6 +6,7 @@ import CustomerReviews from "@/components/CustomerReviews";
 import { GoogleReviews } from "@/components/GoogleReviews";
 import { MapSection } from "@/components/MapSection";
 import { MobileMenu } from "@/components/MobileMenu";
+import { PartnersSection } from "@/components/PartnersSection";
 import { Phone, MapPin, Clock, Star, ChefHat, Zap, Heart } from "lucide-react";
 import { FaFacebook, FaInstagram, FaSnapchat } from "react-icons/fa";
 import fritesImage from "@/assets/frites-belges-realistic.jpg";
@@ -170,6 +171,7 @@ const Index = () => {
             <div className="hidden md:flex items-center space-x-6">
               <button onClick={() => scrollToSection('accueil')} className="text-white hover:text-golden transition-smooth">Accueil</button>
               <button onClick={() => scrollToSection('menu')} className="text-white hover:text-golden transition-smooth">Menu</button>
+              <button onClick={() => scrollToSection('tacos')} className="text-white hover:text-golden transition-smooth">Nos Tacos</button>
               <button onClick={() => scrollToSection('frites')} className="text-white hover:text-golden transition-smooth">Nos Frites</button>
               <button onClick={() => scrollToSection('contact')} className="text-white hover:text-golden transition-smooth">Contact</button>
               <Button variant="cta" size="sm">
@@ -409,7 +411,7 @@ const Index = () => {
             </div>
 
             {/* Tacos */}
-            <div className="menu-category">
+            <div className="menu-category" id="tacos">
               <h3 className="text-3xl font-bold text-foreground mb-8 text-center">🌮 Tacos</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {menuData.tacos.map((item, index) => (
@@ -534,6 +536,9 @@ const Index = () => {
           </div>
         </div>
       </section>
+
+      {/* Partenaires */}
+      <PartnersSection />
 
       {/* Contact Section */}
       <section id="contact" className="py-20 section-gradient">
