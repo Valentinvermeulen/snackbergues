@@ -171,8 +171,9 @@ const Index = () => {
             <div className="hidden md:flex items-center space-x-6">
               <button onClick={() => scrollToSection('accueil')} className="text-white hover:text-golden transition-smooth">Accueil</button>
               <button onClick={() => scrollToSection('menu')} className="text-white hover:text-golden transition-smooth">Menu</button>
-              <button onClick={() => scrollToSection('tacos')} className="text-white hover:text-golden transition-smooth">Nos Tacos</button>
+              <button onClick={() => scrollToSection('tacos-specialite')} className="text-white hover:text-golden transition-smooth">Nos Tacos</button>
               <button onClick={() => scrollToSection('frites')} className="text-white hover:text-golden transition-smooth">Nos Frites</button>
+              <button onClick={() => scrollToSection('partenaires')} className="text-white hover:text-golden transition-smooth">Nos Partenaires</button>
               <button onClick={() => scrollToSection('contact')} className="text-white hover:text-golden transition-smooth">Contact</button>
               <Button variant="cta" size="sm">
                 <Phone className="w-4 h-4 mr-2" />
@@ -324,7 +325,7 @@ const Index = () => {
               </div>
 
               {/* Tacos Spécialité */}
-              <div className="menu-category bg-gradient-to-br from-golden/5 to-primary/5 border-2 border-golden/20">
+              <div id="tacos-specialite" className="menu-category bg-gradient-to-br from-golden/5 to-primary/5 border-2 border-golden/20">
                 <div className="text-center mb-6">
                   <h3 className="text-2xl sm:text-3xl font-bold text-golden mb-2">🌮 TACOS BERGUES</h3>
                   <p className="text-lg text-muted-foreground">Généreux à souhait !</p>

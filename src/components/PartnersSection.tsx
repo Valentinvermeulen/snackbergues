@@ -4,7 +4,7 @@ import { MapPin, Phone, ExternalLink } from "lucide-react";
 
 export const PartnersSection = () => {
   return (
-    <section className="py-20 bg-muted/30">
+    <section id="partenaires" className="py-20 bg-muted/30">
       <div className="container mx-auto px-6">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
@@ -17,10 +17,21 @@ export const PartnersSection = () => {
               {/* Logo */}
               <div className="text-center lg:text-left">
                 <div className="w-48 h-24 mx-auto lg:mx-0 bg-white rounded-lg p-4 shadow-card flex items-center justify-center">
-                  <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">CONFIANCE</div>
-                    <div className="text-lg text-red-500">DÉMÉNAGEMENT</div>
-                  </div>
+                  <img 
+                    src="/confiance-demenagement-logo.png" 
+                    alt="Logo Confiance Déménagement - entreprise de déménagement à Dunkerque, déménagement longue distance, déménagement professionnel, partenaire local"
+                    className="max-w-full max-h-full object-contain"
+                    onError={(e) => {
+                      // Fallback vers le texte si l'image ne charge pas
+                      e.currentTarget.style.display = 'none';
+                      e.currentTarget.parentElement!.innerHTML = `
+                        <div class="text-center">
+                          <div class="text-2xl font-bold text-blue-600">CONFIANCE</div>
+                          <div class="text-lg text-red-500">DÉMÉNAGEMENT</div>
+                        </div>
+                      `;
+                    }}
+                  />
                 </div>
               </div>
               
