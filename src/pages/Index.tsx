@@ -7,7 +7,7 @@ import { GoogleReviews } from "@/components/GoogleReviews";
 import { MapSection } from "@/components/MapSection";
 import { MobileMenu } from "@/components/MobileMenu";
 import { PartnersSection } from "@/components/PartnersSection";
-import { Phone, MapPin, Clock, Star, ChefHat, Zap, Heart } from "lucide-react";
+import { Phone, MapPin, Clock, Star, ChefHat, Zap, Heart, Crown, UtensilsCrossed, Beef, Sandwich, Coffee, Package, Utensils } from "lucide-react";
 import { FaFacebook, FaInstagram, FaSnapchat } from "react-icons/fa";
 import fritesImage from "@/assets/frites-belges-realistic.jpg";
 import burgerImage from "@/assets/burger-chti-realistic.jpg";
@@ -243,14 +243,19 @@ const Index = () => {
       {/* About Section */}
       <section className="py-20 section-gradient">
         <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto text-center space-y-8">
-            <h2 className="text-4xl font-bold text-foreground">L'esprit Ch'ti dans l'assiette</h2>
-            <p className="text-xl text-muted-foreground leading-relaxed">
+        <div className="max-w-4xl mx-auto text-center space-y-8">
+          <div className="space-y-6">
+            <h2 className="text-4xl font-bold text-foreground bg-gradient-to-r from-primary to-golden bg-clip-text text-transparent">
+              L'esprit Ch'ti dans l'assiette
+            </h2>
+            <div className="w-24 h-1 bg-gradient-to-r from-primary to-golden mx-auto rounded-full"></div>
+            <p className="text-xl text-muted-foreground leading-relaxed max-w-3xl mx-auto">
               Au cœur de Bergues, ville emblématique du Nord rendue célèbre par le film "Bienvenue chez les Ch'tis", 
               notre snack vous accueille dans une ambiance chaleureuse et conviviale. Nous perpétuons la tradition 
-              des friteries du Nord avec nos <strong>frites belges à double cuisson</strong>, 
+              des friteries du Nord avec nos <strong className="text-primary">frites belges à double cuisson</strong>, 
               accompagnées de spécialités généreuses préparées avec soin.
             </p>
+          </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-8">
               <Card className="p-6 text-center shadow-card hover:shadow-elegant transition-smooth">
                 <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -284,8 +289,13 @@ const Index = () => {
       <section id="menu" className="py-20 bg-background">
         <div className="container mx-auto px-6">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-foreground mb-4">Notre Menu</h2>
-            <p className="text-xl text-muted-foreground">Des spécialités généreuses préparées avec passion</p>
+            <h2 className="text-4xl font-bold text-foreground mb-4 bg-gradient-to-r from-primary to-golden bg-clip-text text-transparent">
+              Notre Menu
+            </h2>
+            <div className="w-24 h-1 bg-gradient-to-r from-primary to-golden mx-auto rounded-full mb-6"></div>
+            <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+              Des spécialités généreuses préparées avec passion dans la pure tradition Ch'ti
+            </p>
           </div>
 
           <div className="space-y-16">
@@ -294,7 +304,12 @@ const Index = () => {
               {/* Kap Saloon */}
               <div className="menu-category bg-gradient-to-br from-primary/5 to-golden/5 border-2 border-primary/20">
                 <div className="text-center mb-6">
-                  <h3 className="text-2xl sm:text-3xl font-bold text-primary mb-2">🌟 KAP SALOON</h3>
+                  <div className="flex items-center justify-center gap-3 mb-3">
+                    <div className="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center">
+                      <Crown className="w-6 h-6 text-primary" />
+                    </div>
+                    <h3 className="text-2xl sm:text-3xl font-bold text-primary">KAP SALOON</h3>
+                  </div>
                   <p className="text-lg text-muted-foreground">Notre signature !</p>
                 </div>
                 <div className="food-card p-6 group">
@@ -327,7 +342,12 @@ const Index = () => {
               {/* Tacos Spécialité */}
               <div id="tacos-specialite" className="menu-category bg-gradient-to-br from-golden/5 to-primary/5 border-2 border-golden/20">
                 <div className="text-center mb-6">
-                  <h3 className="text-2xl sm:text-3xl font-bold text-golden mb-2">🌮 TACOS BERGUES</h3>
+                  <div className="flex items-center justify-center gap-3 mb-3">
+                    <div className="w-10 h-10 bg-golden/20 rounded-full flex items-center justify-center">
+                      <UtensilsCrossed className="w-6 h-6 text-golden" />
+                    </div>
+                    <h3 className="text-2xl sm:text-3xl font-bold text-golden">TACOS BERGUES</h3>
+                  </div>
                   <p className="text-lg text-muted-foreground">Généreux à souhait !</p>
                 </div>
                 <div className="food-card p-6 group">
@@ -360,14 +380,24 @@ const Index = () => {
 
             {/* Menu complet */}
             <div className="space-y-12">
-              <div className="text-center">
-                <h3 className="text-3xl font-bold text-foreground mb-4">Menu Complet</h3>
-                <p className="text-muted-foreground">Toutes nos spécialités préparées avec passion</p>
+              <div className="text-center mb-16">
+                <h3 className="text-3xl font-bold text-foreground mb-4 bg-gradient-to-r from-primary to-golden bg-clip-text text-transparent">
+                  Menu Complet
+                </h3>
+                <div className="w-24 h-1 bg-gradient-to-r from-primary to-golden mx-auto rounded-full mb-4"></div>
+                <p className="text-muted-foreground max-w-2xl mx-auto">
+                  Toutes nos spécialités préparées avec passion et des ingrédients de qualité
+                </p>
               </div>
 
             {/* Burgers */}
             <div className="menu-category">
-              <h3 className="text-3xl font-bold text-foreground mb-8 text-center">🍔 Burgers</h3>
+              <div className="flex items-center justify-center gap-3 mb-8">
+                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                  <Beef className="w-7 h-7 text-primary" />
+                </div>
+                <h3 className="text-3xl font-bold text-foreground">Burgers</h3>
+              </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {menuData.burgers.map((item, index) => (
                   <div key={index} className="food-card p-6 group">
@@ -390,7 +420,12 @@ const Index = () => {
 
             {/* Kebabs */}
             <div className="menu-category">
-              <h3 className="text-3xl font-bold text-foreground mb-8 text-center">🥙 Kebabs</h3>
+              <div className="flex items-center justify-center gap-3 mb-8">
+                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                  <Sandwich className="w-7 h-7 text-primary" />
+                </div>
+                <h3 className="text-3xl font-bold text-foreground">Kebabs</h3>
+              </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {menuData.kebabs.map((item, index) => (
                   <div key={index} className="food-card p-6 group">
@@ -413,7 +448,12 @@ const Index = () => {
 
             {/* Tacos */}
             <div className="menu-category" id="tacos">
-              <h3 className="text-3xl font-bold text-foreground mb-8 text-center">🌮 Tacos</h3>
+              <div className="flex items-center justify-center gap-3 mb-8">
+                <div className="w-12 h-12 bg-golden/10 rounded-full flex items-center justify-center">
+                  <UtensilsCrossed className="w-7 h-7 text-golden" />
+                </div>
+                <h3 className="text-3xl font-bold text-foreground">Tacos</h3>
+              </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {menuData.tacos.map((item, index) => (
                   <div key={index} className="food-card p-6 group">
@@ -436,7 +476,12 @@ const Index = () => {
 
             {/* Sandwichs */}
             <div className="menu-category">
-              <h3 className="text-3xl font-bold text-foreground mb-8 text-center">🥪 Sandwichs</h3>
+              <div className="flex items-center justify-center gap-3 mb-8">
+                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                  <Coffee className="w-7 h-7 text-primary" />
+                </div>
+                <h3 className="text-3xl font-bold text-foreground">Sandwichs</h3>
+              </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {menuData.sandwichs.map((item, index) => (
                   <div key={index} className="food-card p-6">
@@ -452,7 +497,12 @@ const Index = () => {
 
             {/* Accompagnements */}
             <div className="menu-category">
-              <h3 className="text-3xl font-bold text-foreground mb-8 text-center">Accompagnements</h3>
+              <div className="flex items-center justify-center gap-3 mb-8">
+                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                  <Package className="w-7 h-7 text-primary" />
+                </div>
+                <h3 className="text-3xl font-bold text-foreground">Accompagnements</h3>
+              </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {menuData.accompagnements.map((item, index) => (
                   <div key={index} className="food-card p-6">
@@ -468,7 +518,12 @@ const Index = () => {
 
             {/* Extras & Desserts */}
             <div className="menu-category">
-              <h3 className="text-3xl font-bold text-foreground mb-8 text-center">Extras & Desserts</h3>
+              <div className="flex items-center justify-center gap-3 mb-8">
+                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                  <Utensils className="w-7 h-7 text-primary" />
+                </div>
+                <h3 className="text-3xl font-bold text-foreground">Extras & Desserts</h3>
+              </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {menuData.extras.map((item, index) => (
                   <div key={index} className="food-card p-6">
@@ -668,18 +723,22 @@ const Index = () => {
                 <p>13 Rue Anglaise, 59380 Bergues</p>
                 <a 
                   href="tel:+33952915571" 
-                  className="text-primary font-semibold hover:underline transition-smooth"
+                  className="text-primary font-semibold hover:underline transition-smooth flex items-center gap-2"
                 >
-                  📞 09 52 91 55 71
+                  <Phone className="w-4 h-4" />
+                  09 52 91 55 71
                 </a>
               </div>
             </div>
 
             <div className="pt-6 border-t border-border/20">
-              <p className="text-sm text-muted-foreground">
-                🍟 La vraie frite belge vous attend à Bergues ! 
-                <span className="text-primary font-semibold"> Tradition Ch'ti • Double cuisson authentique</span>
-              </p>
+              <div className="flex items-center justify-center gap-2">
+                <ChefHat className="w-5 h-5 text-primary" />
+                <p className="text-sm text-muted-foreground">
+                  La vraie frite belge vous attend à Bergues ! 
+                  <span className="text-primary font-semibold"> Tradition Ch'ti • Double cuisson authentique</span>
+                </p>
+              </div>
             </div>
           </div>
         </div>

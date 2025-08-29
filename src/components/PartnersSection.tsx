@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { MapPin, Phone, ExternalLink } from "lucide-react";
+import { MapPin, Phone, ExternalLink, Handshake } from "lucide-react";
 
 export const PartnersSection = () => {
   return (
@@ -8,7 +8,12 @@ export const PartnersSection = () => {
       <div className="container mx-auto px-6">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-foreground mb-4">🤝 Nos Partenaires de Confiance</h2>
+            <div className="flex items-center justify-center gap-3 mb-4">
+              <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                <Handshake className="w-6 h-6 text-primary" />
+              </div>
+              <h2 className="text-4xl font-bold text-foreground">Nos Partenaires de Confiance</h2>
+            </div>
             <p className="text-xl text-muted-foreground">Des partenaires qui nous accompagnent dans notre réussite</p>
           </div>
 
@@ -16,22 +21,11 @@ export const PartnersSection = () => {
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
               {/* Logo */}
               <div className="text-center lg:text-left">
-                <div className="w-48 h-24 mx-auto lg:mx-0 bg-white rounded-lg p-4 shadow-card flex items-center justify-center">
-                  <img 
-                    src="/confiance-demenagement-logo.png" 
-                    alt="Logo Confiance Déménagement - entreprise de déménagement à Dunkerque, déménagement longue distance, déménagement professionnel, partenaire local"
-                    className="max-w-full max-h-full object-contain"
-                    onError={(e) => {
-                      // Fallback vers le texte si l'image ne charge pas
-                      e.currentTarget.style.display = 'none';
-                      e.currentTarget.parentElement!.innerHTML = `
-                        <div class="text-center">
-                          <div class="text-2xl font-bold text-blue-600">CONFIANCE</div>
-                          <div class="text-lg text-red-500">DÉMÉNAGEMENT</div>
-                        </div>
-                      `;
-                    }}
-                  />
+                <div className="w-48 h-24 mx-auto lg:mx-0 bg-white rounded-lg p-4 shadow-card flex items-center justify-center border border-border/20">
+                  <div className="text-center">
+                    <div className="text-xl font-bold text-blue-600 tracking-tight">CONFIANCE</div>
+                    <div className="text-sm font-medium text-red-500 tracking-wide">DÉMÉNAGEMENT</div>
+                  </div>
                 </div>
               </div>
               
