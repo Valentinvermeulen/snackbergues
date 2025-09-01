@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { MapPin, Phone, ExternalLink, Handshake } from "lucide-react";
+import { MapPin, Phone, ExternalLink } from "lucide-react";
 
 export const PartnersSection = () => {
   return (
@@ -10,7 +10,7 @@ export const PartnersSection = () => {
           <div className="text-center mb-12">
             <div className="flex items-center justify-center gap-3 mb-4">
               <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                <Handshake className="w-6 h-6 text-primary" />
+                <i className="fas fa-handshake text-primary text-xl"></i>
               </div>
               <h2 className="text-4xl font-bold text-foreground">Nos Partenaires de Confiance</h2>
             </div>
@@ -22,7 +22,18 @@ export const PartnersSection = () => {
               {/* Logo */}
               <div className="text-center lg:text-left">
                 <div className="w-48 h-24 mx-auto lg:mx-0 bg-white rounded-lg p-4 shadow-card flex items-center justify-center border border-border/20">
-                  <div className="text-center">
+                  <img 
+                    src="/confiance-demenagement-logo.png" 
+                    alt="Logo Confiance Déménagement - entreprise de déménagement à Dunkerque"
+                    className="max-w-full max-h-full object-contain"
+                    onError={(e) => {
+                      const target = e.currentTarget as HTMLImageElement;
+                      target.style.display = 'none';
+                      const fallback = target.nextElementSibling as HTMLElement;
+                      if (fallback) fallback.style.display = 'block';
+                    }}
+                  />
+                  <div className="text-center hidden">
                     <div className="text-xl font-bold text-blue-600 tracking-tight">CONFIANCE</div>
                     <div className="text-sm font-medium text-red-500 tracking-wide">DÉMÉNAGEMENT</div>
                   </div>
@@ -42,11 +53,11 @@ export const PartnersSection = () => {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="flex items-center space-x-2">
-                    <MapPin className="w-5 h-5 text-primary" />
+                    <i className="fas fa-map-marker-alt text-primary"></i>
                     <span className="text-sm text-muted-foreground">21 rue Jean Jaurès, 59140 Dunkerque</span>
                   </div>
                   <div className="flex items-center space-x-2">
-                    <Phone className="w-5 h-5 text-primary" />
+                    <i className="fas fa-phone text-primary"></i>
                     <a 
                       href="tel:+33361170446" 
                       className="text-sm text-primary hover:text-primary/80 transition-smooth font-medium"
@@ -62,7 +73,7 @@ export const PartnersSection = () => {
                     size="sm"
                     onClick={() => window.open('https://confiancedemenagement.fr', '_blank')}
                   >
-                    <ExternalLink className="w-4 h-4 mr-2" />
+                    <i className="fas fa-external-link-alt mr-2"></i>
                     Visiter leur site
                   </Button>
                   <Button 
@@ -70,7 +81,7 @@ export const PartnersSection = () => {
                     size="sm"
                     onClick={() => window.open('tel:+33361170446', '_self')}
                   >
-                    <Phone className="w-4 h-4 mr-2" />
+                    <i className="fas fa-phone mr-2"></i>
                     Appeler maintenant
                   </Button>
                 </div>

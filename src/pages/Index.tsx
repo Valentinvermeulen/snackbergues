@@ -7,7 +7,7 @@ import { GoogleReviews } from "@/components/GoogleReviews";
 import { MapSection } from "@/components/MapSection";
 import { MobileMenu } from "@/components/MobileMenu";
 import { PartnersSection } from "@/components/PartnersSection";
-import { Phone, MapPin, Clock, Star, ChefHat, Zap, Heart, Crown, UtensilsCrossed, Beef, Sandwich, Coffee, Package, Utensils } from "lucide-react";
+import { Phone, MapPin, Clock, Star, ChefHat, Zap, Heart } from "lucide-react";
 import { FaFacebook, FaInstagram, FaSnapchat } from "react-icons/fa";
 import fritesImage from "@/assets/frites-belges-realistic.jpg";
 import burgerImage from "@/assets/burger-chti-realistic.jpg";
@@ -306,7 +306,7 @@ const Index = () => {
                 <div className="text-center mb-6">
                   <div className="flex items-center justify-center gap-3 mb-3">
                     <div className="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center">
-                      <Crown className="w-6 h-6 text-primary" />
+                      <i className="fas fa-crown text-primary"></i>
                     </div>
                     <h3 className="text-2xl sm:text-3xl font-bold text-primary">KAP SALOON</h3>
                   </div>
@@ -344,7 +344,7 @@ const Index = () => {
                 <div className="text-center mb-6">
                   <div className="flex items-center justify-center gap-3 mb-3">
                     <div className="w-10 h-10 bg-golden/20 rounded-full flex items-center justify-center">
-                      <UtensilsCrossed className="w-6 h-6 text-golden" />
+                      <i className="fas fa-utensils text-golden"></i>
                     </div>
                     <h3 className="text-2xl sm:text-3xl font-bold text-golden">TACOS BERGUES</h3>
                   </div>
@@ -394,7 +394,7 @@ const Index = () => {
             <div className="menu-category">
               <div className="flex items-center justify-center gap-3 mb-8">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <Beef className="w-7 h-7 text-primary" />
+                  <i className="fas fa-hamburger text-primary text-xl"></i>
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Burgers</h3>
               </div>
@@ -422,7 +422,7 @@ const Index = () => {
             <div className="menu-category">
               <div className="flex items-center justify-center gap-3 mb-8">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <Sandwich className="w-7 h-7 text-primary" />
+                  <i className="fas fa-meat text-primary text-xl"></i>
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Kebabs</h3>
               </div>
@@ -450,7 +450,7 @@ const Index = () => {
             <div className="menu-category" id="tacos">
               <div className="flex items-center justify-center gap-3 mb-8">
                 <div className="w-12 h-12 bg-golden/10 rounded-full flex items-center justify-center">
-                  <UtensilsCrossed className="w-7 h-7 text-golden" />
+                  <i className="fas fa-utensils text-golden text-xl"></i>
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Tacos</h3>
               </div>
@@ -478,7 +478,7 @@ const Index = () => {
             <div className="menu-category">
               <div className="flex items-center justify-center gap-3 mb-8">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <Coffee className="w-7 h-7 text-primary" />
+                  <i className="fas fa-bread-slice text-primary text-xl"></i>
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Sandwichs</h3>
               </div>
@@ -499,7 +499,7 @@ const Index = () => {
             <div className="menu-category">
               <div className="flex items-center justify-center gap-3 mb-8">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <Package className="w-7 h-7 text-primary" />
+                  <i className="fas fa-box text-primary text-xl"></i>
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Accompagnements</h3>
               </div>
@@ -520,7 +520,7 @@ const Index = () => {
             <div className="menu-category">
               <div className="flex items-center justify-center gap-3 mb-8">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <Utensils className="w-7 h-7 text-primary" />
+                  <i className="fas fa-cookie-bite text-primary text-xl"></i>
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Extras & Desserts</h3>
               </div>
@@ -655,8 +655,8 @@ const Index = () => {
 
                   <div className="mt-8 space-y-4">
                     <Button variant="cta" size="lg" className="w-full">
-                      <Phone className="w-5 h-5 mr-2" />
-                      Appeler : 09 52 91 55 71
+                      <Phone className="w-5 h-5 mr-2 hidden sm:inline" />
+                      <span className="hidden sm:inline">Appeler : </span>09 52 91 55 71
                     </Button>
                   </div>
                 </Card>
