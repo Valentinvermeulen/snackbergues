@@ -176,7 +176,7 @@ const Index = () => {
               <button onClick={() => scrollToSection('partenaires')} className="text-white hover:text-golden transition-smooth">Nos Partenaires</button>
               <button onClick={() => scrollToSection('contact')} className="text-white hover:text-golden transition-smooth">Contact</button>
               <Button variant="cta" size="sm">
-                <Phone className="w-4 h-4 mr-2" />
+                <i className="fas fa-phone mr-2"></i>
                 09 52 91 55 71
               </Button>
             </div>
@@ -214,7 +214,7 @@ const Index = () => {
                   className="w-full sm:w-auto text-xl py-6 px-8 animate-pulse"
                   onClick={() => window.open('tel:+33952915571', '_self')}
                 >
-                  <Phone className="w-6 h-6 mr-3" />
+                  <i className="fas fa-phone mr-3"></i>
                   Appelez maintenant : 09 52 91 55 71
                 </Button>
                 
@@ -613,7 +613,7 @@ const Index = () => {
                   
                   <div className="space-y-6">
                     <div className="flex items-start space-x-4">
-                      <MapPin className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
+                      <i className="fas fa-map-marker-alt text-primary text-xl mt-1 flex-shrink-0"></i>
                       <div>
                         <p className="font-semibold text-foreground">Adresse</p>
                         <p className="text-muted-foreground">13 Rue Anglaise</p>
@@ -630,7 +630,7 @@ const Index = () => {
                     </div>
                     
                     <div className="flex items-start space-x-4">
-                      <Phone className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
+                      <i className="fas fa-phone text-primary text-xl mt-1 flex-shrink-0"></i>
                       <div>
                         <p className="font-semibold text-foreground">Téléphone</p>
                         <a href="tel:+33952915571" className="text-xl font-bold text-primary hover:underline">
@@ -641,7 +641,7 @@ const Index = () => {
                     </div>
                     
                     <div className="flex items-start space-x-4">
-                      <Clock className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
+                      <i className="fas fa-clock text-primary text-xl mt-1 flex-shrink-0"></i>
                       <div>
                         <p className="font-semibold text-foreground">Horaires d'ouverture</p>
                         <div className="text-muted-foreground space-y-1">
@@ -655,7 +655,7 @@ const Index = () => {
 
                   <div className="mt-8 space-y-4">
                     <Button variant="cta" size="lg" className="w-full">
-                      <Phone className="w-5 h-5 mr-2 hidden sm:inline" />
+                      <i className="fas fa-phone mr-2 hidden sm:inline"></i>
                       <span className="hidden sm:inline">Appeler : </span>09 52 91 55 71
                     </Button>
                   </div>
@@ -725,7 +725,7 @@ const Index = () => {
                   href="tel:+33952915571" 
                   className="text-primary font-semibold hover:underline transition-smooth flex items-center gap-2"
                 >
-                  <Phone className="w-4 h-4" />
+                  <i className="fas fa-phone"></i>
                   09 52 91 55 71
                 </a>
               </div>
@@ -733,7 +733,7 @@ const Index = () => {
 
             <div className="pt-6 border-t border-border/20">
               <div className="flex items-center justify-center gap-2">
-                <ChefHat className="w-5 h-5 text-primary" />
+                <i className="fas fa-chef-hat text-primary"></i>
                 <p className="text-sm text-muted-foreground">
                   La vraie frite belge vous attend à Bergues ! 
                   <span className="text-primary font-semibold"> Tradition Ch'ti • Double cuisson authentique</span>
