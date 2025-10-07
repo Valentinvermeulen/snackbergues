@@ -160,15 +160,15 @@ const Index = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Header Navigation avec nouveau gradient */}
-      <header className="fixed top-0 w-full header-gradient backdrop-blur-md border-b border-border z-50 shadow-card">
-        <nav className="container mx-auto px-4 sm:px-6 py-4">
+      {/* Header Navigation avec fond noir pour logo */}
+      <header className="fixed top-0 w-full bg-black/95 backdrop-blur-md border-b border-white/10 z-50 shadow-xl">
+        <nav className="container mx-auto px-4 sm:px-6 py-3">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-3">
               <img 
                 src={logoSnackBergues} 
                 alt="Logo Snack Bergues - un goût unique" 
-                className="h-12 sm:h-14 w-auto"
+                className="h-14 sm:h-16 w-auto"
               />
             </div>
             <div className="hidden md:flex items-center space-x-6">
@@ -401,7 +401,7 @@ const Index = () => {
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Burgers</h3>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 {menuData.burgers.map((item, index) => (
                   <div key={index} className="food-card p-6 group">
                     <div className="mb-4 overflow-hidden rounded-xl">
@@ -429,7 +429,7 @@ const Index = () => {
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Kebabs</h3>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {menuData.kebabs.map((item, index) => (
                   <div key={index} className="food-card p-6 group">
                     <div className="mb-4 overflow-hidden rounded-xl">
@@ -457,7 +457,7 @@ const Index = () => {
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Tacos</h3>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {menuData.tacos.map((item, index) => (
                   <div key={index} className="food-card p-6 group">
                     <div className="mb-4 overflow-hidden rounded-xl">
@@ -485,7 +485,7 @@ const Index = () => {
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Sandwichs</h3>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {menuData.sandwichs.map((item, index) => (
                   <div key={index} className="food-card p-6">
                     <div className="flex justify-between items-start mb-2">
@@ -506,7 +506,7 @@ const Index = () => {
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Accompagnements</h3>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 {menuData.accompagnements.map((item, index) => (
                   <div key={index} className="food-card p-6">
                     <div className="flex justify-between items-start mb-2">
@@ -527,7 +527,7 @@ const Index = () => {
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Extras & Desserts</h3>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 {menuData.extras.map((item, index) => (
                   <div key={index} className="food-card p-6">
                     <div className="flex justify-between items-start mb-2">

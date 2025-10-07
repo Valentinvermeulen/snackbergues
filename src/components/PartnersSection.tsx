@@ -21,11 +21,11 @@ export const PartnersSection = () => {
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
               {/* Logo */}
               <div className="text-center lg:text-left">
-                <div className="w-48 h-24 mx-auto lg:mx-0 bg-white rounded-lg p-4 shadow-card flex items-center justify-center border border-border/20">
+                <div className="mx-auto lg:mx-0 flex items-center justify-center">
                   <img 
                     src="/confiance-demenagement-logo.png" 
                     alt="Logo Confiance Déménagement - entreprise de déménagement à Dunkerque"
-                    className="max-w-full max-h-full object-contain"
+                    className="w-64 h-auto object-contain"
                     onError={(e) => {
                       const target = e.currentTarget as HTMLImageElement;
                       target.style.display = 'none';
