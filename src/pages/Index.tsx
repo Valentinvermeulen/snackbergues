@@ -13,7 +13,7 @@ import logoSnackBergues from "@/assets/logo-snack-bergues.jpg";
 import fritesImage from "@/assets/frites-belges-realistic.jpg";
 import burgerImage from "@/assets/burger-chti-realistic.jpg";
 import tacosImage from "@/assets/tacos-realistic.jpg";
-import kapSaloonImage from "@/assets/kap-saloon-realistic.jpg";
+import kapSaloonImage from "@/assets/kap-saloon-realistic.png";
 import kebabImage from "@/assets/kebab-realistic.jpg";
 
 const Index = () => {
@@ -26,41 +26,61 @@ const Index = () => {
   const menuData = {
     burgers: [
       {
-        name: "Burger Classique",
-        description: "Steak haché, cheddar, salade, tomate, oignons, sauce maison",
-        price: "5,50€",
-        image: burgerImage
-      },
-      {
-        name: "Burger Ch'ti",
-        description: "Steak haché, maroilles du Nord, oignons frits dorés, sauce spéciale",
-        price: "6,50€",
-        image: burgerImage
-      },
-      {
-        name: "Double Burger",
-        description: "Double steak haché, double fromage, salade, tomate, sauce burger",
-        price: "7,50€",
+        name: "Cheese Burger",
+        description: "Double steak 45g, Cheddar, salade, tomate, oignons, sauce",
+        price: "4,50€",
         image: burgerImage
       },
       {
         name: "Chicken Burger",
-        description: "Filet de poulet pané croustillant, salade, tomate, sauce blanche",
-        price: "6,00€",
+        description: "Poulet panné, Cheddar, salade, tomate, oignons, sauce",
+        price: "4,50€",
+        image: burgerImage
+      },
+      {
+        name: "Montagnard",
+        description: "Double steak 45g , raclette , fromage, salade, tomate, oignons, sauce",
+        price: "5,50€",
+        image: burgerImage
+      },
+      {
+        name: "Rosti Burger",
+        description: "Double steack 45g , Galette de pomme de terre salade, cheddar, salade, tomate, oignons, sauce",
+        price: "5,50€",
+        image: burgerImage
+      }
+      ,
+      {
+        name: "Big Burger",
+        description: "steack 180g , cheddar, salade, tomate, oignons, sauce",
+        price: "6,50€",
+        image: burgerImage
+      }
+      ,
+      {
+        name: "Mega Burger",
+        description: "steack 180g , Galette de pomme de terre salade, cheddar, salade, tomate, oignons, sauce",
+        price: "7,50€",
         image: burgerImage
       }
     ],
     kebabs: [
       {
-        name: "Kebab Classique",
-        description: "Viande d'agneau marinée, pain pita, crudités, sauce blanche ou harissa",
-        price: "6,00€",
+        name: "Kebab Faluche",
+        description: "Viande d'agneau, pain , crudités, sauce au choix",
+        price: "5,50€",
         image: kebabImage
       },
       {
-        name: "Kebab Bergues",
-        description: "Viande d'agneau, pain pita grillé, crudités fraîches, sauce maison",
-        price: "6,50€",
+        name: "Kebab Galette",
+        description: "Viande d'agneau, pain libanais grillé, crudités fraîches, sauce au choix",
+        price: "5,50€",
+        image: kebabImage
+      },
+      {
+        name: "Kebab Baguette",
+        description: "Viande d'agneau, pain baguette, crudités fraîches, sauce au choix",
+        price: "5,50€",
         image: kebabImage
       },
       {
@@ -72,13 +92,13 @@ const Index = () => {
     ],
     tacos: [
       {
-        name: "Tacos Simple",
+        name: "Tacos S",
         description: "Tortilla grillée, viande au choix, fromage fondu, crudités",
         price: "6,00€",
         image: tacosImage
       },
       {
-        name: "Tacos Maison",
+        name: "Tacos M",
         description: "Tortilla grillée, double viande, fromage, crudités, sauces maison",
         price: "8,50€",
         image: tacosImage
@@ -119,7 +139,7 @@ const Index = () => {
       description: "Notre spécialité ! Base de frites belges dorées, fromage fondu généreux, viande au choix, crudités fraîches",
       price: "à partir de 6,50€",
       image: kapSaloonImage,
-      variants: ["Poulet", "Kebab", "Steak haché", "Merguez"]
+      variants: ["Poulet", "Kebab", "Steak haché", "Merguez", "Cordon Bleu", "Nuggets", "Mexcicanos", "Tenders", "Fricadelle"]
     },
     accompagnements: [
       {
