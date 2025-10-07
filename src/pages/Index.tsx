@@ -9,6 +9,7 @@ import { MobileMenu } from "@/components/MobileMenu";
 import { PartnersSection } from "@/components/PartnersSection";
 import { Phone, MapPin, Clock, Star, ChefHat, Zap, Heart } from "lucide-react";
 import { FaFacebook, FaInstagram, FaSnapchat } from "react-icons/fa";
+import logoSnackBergues from "@/assets/logo-snack-bergues.jpg";
 import fritesImage from "@/assets/frites-belges-realistic.jpg";
 import burgerImage from "@/assets/burger-chti-realistic.jpg";
 import tacosImage from "@/assets/tacos-realistic.jpg";
@@ -163,10 +164,12 @@ const Index = () => {
       <header className="fixed top-0 w-full header-gradient backdrop-blur-md border-b border-border z-50 shadow-card">
         <nav className="container mx-auto px-4 sm:px-6 py-4">
           <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-2">
-              <h1 className="text-xl sm:text-2xl font-bold text-white">SNACK BERGUES</h1>
-              <span className="hidden sm:inline text-white/70">•</span>
-              <span className="hidden sm:inline text-sm text-white/80 font-medium">un goût unique</span>
+            <div className="flex items-center space-x-3">
+              <img 
+                src={logoSnackBergues} 
+                alt="Logo Snack Bergues - un goût unique" 
+                className="h-12 sm:h-14 w-auto"
+              />
             </div>
             <div className="hidden md:flex items-center space-x-6">
               <button onClick={() => scrollToSection('accueil')} className="text-white hover:text-golden transition-smooth">Accueil</button>
