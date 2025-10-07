@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import fritesImage from "@/assets/frites-belges-realistic.jpg";
 import burgerImage from "@/assets/burger-chti-realistic.jpg";
-import tacosImage from "@/assets/tacos-realistic.jpg";
+import tacosImage from "@/assets/tacos-realistic.png";
 import kapSaloonImage from "@/assets/kap-saloon-realistic.png";
 import kebabImage from "@/assets/kebab-realistic.jpg";
 
