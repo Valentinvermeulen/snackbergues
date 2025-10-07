@@ -12,7 +12,7 @@ import { FaFacebook, FaInstagram, FaSnapchat } from "react-icons/fa";
 import logoSnackBergues from "@/assets/logo-snack-bergues.jpg";
 import fritesImage from "@/assets/frites-belges-realistic.jpg";
 import burgerImage from "@/assets/burger-chti-realistic.jpg";
-import tacosImage from "@/assets/tacos-realistic.jpg";
+import tacosImage from "@/assets/tacos-realistic.png";
 import kapSaloonImage from "@/assets/kap-saloon-realistic.png";
 import kebabImage from "@/assets/kebab-realistic.jpg";
 
@@ -99,7 +99,7 @@ const Index = () => {
       },
       {
         name: "Tacos M",
-        description: "Tortilla grillée, double viande, fromage, crudités, sauces maison",
+        description: "Tortilla grillée, double viande, fromage, crudités, sauces",
         price: "8,50€",
         image: tacosImage
       },
@@ -111,32 +111,42 @@ const Index = () => {
       }
     ],
     tacosSpecialite: {
-      name: "Tacos Bergues Spécial",
-      description: "Notre spécialité tacos ! Triple garniture généreuse, fromage raclette fondu, crudités du Nord, sauces maison",
+      name: "Notre Tacos Berguois",
+      description: "Notre spécialité tacos ! Triple garniture généreuse, fromage raclette fondu, crudités du Nord, sauces fraiches au choix",
       price: "à partir de 8,50€",
       image: tacosImage,
-      variants: ["Poulet Ch'ti", "Kebab", "Steak haché", "Merguez épicée"]
+      variants: ["Poulet mariné", "Kebab", "Steak", "Merguez"]
     },
     sandwichs: [
       {
-        name: "Sandwich Jambon-Beurre",
-        description: "Pain de campagne frais, jambon blanc de qualité, beurre doux des Flandres",
+        name: "Sandwich Crâbe-surimi",
+        description: "Froid, Tartinable de crâbe , Avec ou sans crudités",
+        price: "4€"
+      },
+      {
+        name: "Sandwich au Thon",
+        description: "Froid, Tartinable de thon , Avec ou sans crudités",
+        price: "4€"
+      },
+      {
+        name: "Sandwich Chicken",
+        description: "Viande de Poulet, crudités",
         price: "4,50€"
       },
       {
-        name: "Sandwich Poulet",
-        description: "Pain baguette, escalope de poulet grillée, salade, tomate, mayonnaise",
-        price: "5,50€"
+        name: "Sandwich Poulet Curry",
+        description: "Poulet, salade, tomate, oignons, Curry",
+        price: "4,50€"
       },
       {
-        name: "Croque-Monsieur",
-        description: "Pain de mie, jambon, fromage gratiné, servi chaud",
-        price: "5,00€"
+        name: "Sandwich viande",
+        description: "Viandes au choix, salade, tomate, oignons, Curry",
+        price: "5€"
       }
     ],
     kapSaloon: {
       name: "Kap Saloon",
-      description: "Notre spécialité ! Base de frites belges dorées, fromage fondu généreux, viande au choix, crudités fraîches",
+      description: "Une spécialité ! Base de crudités fraîches, fromage fondu généreux, viande au choix, frites belges dorées",
       price: "à partir de 6,50€",
       image: kapSaloonImage,
       variants: ["Poulet", "Kebab", "Steak haché", "Merguez", "Cordon Bleu", "Nuggets", "Mexcicanos", "Tenders", "Fricadelle"]
