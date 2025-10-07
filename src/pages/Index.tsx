@@ -7,7 +7,7 @@ import { GoogleReviews } from "@/components/GoogleReviews";
 import { MapSection } from "@/components/MapSection";
 import { MobileMenu } from "@/components/MobileMenu";
 import { PartnersSection } from "@/components/PartnersSection";
-import { Phone, MapPin, Clock, Star, ChefHat, Zap, Heart } from "lucide-react";
+import { Phone, MapPin, Clock, Star, ChefHat, Zap, Heart, Crown, UtensilsCrossed, Beef, Cookie, Sandwich, Package2 } from "lucide-react";
 import { FaFacebook, FaInstagram, FaSnapchat } from "react-icons/fa";
 import logoSnackBergues from "@/assets/logo-snack-bergues.jpg";
 import fritesImage from "@/assets/frites-belges-realistic.jpg";
@@ -190,8 +190,8 @@ const Index = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Header Navigation avec fond noir pour logo */}
-      <header className="fixed top-0 w-full bg-black/95 backdrop-blur-md border-b border-white/10 z-50 shadow-xl">
+      {/* Header Navigation avec fond blanc pour logo */}
+      <header className="fixed top-0 w-full bg-white/95 backdrop-blur-md border-b border-gray-200 z-50 shadow-xl">
         <nav className="container mx-auto px-4 sm:px-6 py-3">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-3">
@@ -202,14 +202,14 @@ const Index = () => {
               />
             </div>
             <div className="hidden md:flex items-center space-x-6">
-              <button onClick={() => scrollToSection('accueil')} className="text-white hover:text-golden transition-smooth">Accueil</button>
-              <button onClick={() => scrollToSection('menu')} className="text-white hover:text-golden transition-smooth">Menu</button>
-              <button onClick={() => scrollToSection('tacos-specialite')} className="text-white hover:text-golden transition-smooth">Nos Tacos</button>
-              <button onClick={() => scrollToSection('frites')} className="text-white hover:text-golden transition-smooth">Nos Frites</button>
-              <button onClick={() => scrollToSection('partenaires')} className="text-white hover:text-golden transition-smooth">Nos Partenaires</button>
-              <button onClick={() => scrollToSection('contact')} className="text-white hover:text-golden transition-smooth">Contact</button>
+              <button onClick={() => scrollToSection('accueil')} className="text-gray-800 hover:text-primary transition-smooth font-medium">Accueil</button>
+              <button onClick={() => scrollToSection('menu')} className="text-gray-800 hover:text-primary transition-smooth font-medium">Menu</button>
+              <button onClick={() => scrollToSection('tacos-specialite')} className="text-gray-800 hover:text-primary transition-smooth font-medium">Nos Tacos</button>
+              <button onClick={() => scrollToSection('frites')} className="text-gray-800 hover:text-primary transition-smooth font-medium">Nos Frites</button>
+              <button onClick={() => scrollToSection('partenaires')} className="text-gray-800 hover:text-primary transition-smooth font-medium">Nos Partenaires</button>
+              <button onClick={() => scrollToSection('contact')} className="text-gray-800 hover:text-primary transition-smooth font-medium">Contact</button>
               <Button variant="cta" size="sm">
-                <i className="fas fa-phone mr-2"></i>
+                <Phone className="w-4 h-4 mr-2" />
                 09 52 91 55 71
               </Button>
             </div>
@@ -241,13 +241,13 @@ const Index = () => {
               
               {/* CTA principal très visible */}
               <div className="space-y-4">
-                <Button 
+                  <Button 
                   variant="hero" 
                   size="xl" 
                   className="w-full sm:w-auto text-xl py-6 px-8 animate-pulse"
                   onClick={() => window.open('tel:+33952915571', '_self')}
                 >
-                  <i className="fas fa-phone mr-3"></i>
+                  <Phone className="w-6 h-6 mr-3" />
                   Appelez maintenant : 09 52 91 55 71
                 </Button>
                 
@@ -339,7 +339,7 @@ const Index = () => {
                 <div className="text-center mb-6">
                   <div className="flex items-center justify-center gap-3 mb-3">
                     <div className="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center">
-                      <i className="fas fa-crown text-primary"></i>
+                      <Crown className="w-6 h-6 text-primary" />
                     </div>
                     <h3 className="text-2xl sm:text-3xl font-bold text-primary">KAP SALOON</h3>
                   </div>
@@ -377,7 +377,7 @@ const Index = () => {
                 <div className="text-center mb-6">
                   <div className="flex items-center justify-center gap-3 mb-3">
                     <div className="w-10 h-10 bg-golden/20 rounded-full flex items-center justify-center">
-                      <i className="fas fa-utensils text-golden"></i>
+                      <UtensilsCrossed className="w-6 h-6 text-golden" />
                     </div>
                     <h3 className="text-2xl sm:text-3xl font-bold text-golden">TACOS BERGUES</h3>
                   </div>
@@ -427,7 +427,7 @@ const Index = () => {
             <div className="menu-category">
               <div className="flex items-center justify-center gap-3 mb-8">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <i className="fas fa-hamburger text-primary text-xl"></i>
+                  <ChefHat className="w-7 h-7 text-primary" />
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Burgers</h3>
               </div>
@@ -455,7 +455,7 @@ const Index = () => {
             <div className="menu-category">
               <div className="flex items-center justify-center gap-3 mb-8">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <i className="fas fa-meat text-primary text-xl"></i>
+                  <Beef className="w-7 h-7 text-primary" />
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Kebabs</h3>
               </div>
@@ -483,7 +483,7 @@ const Index = () => {
             <div className="menu-category" id="tacos">
               <div className="flex items-center justify-center gap-3 mb-8">
                 <div className="w-12 h-12 bg-golden/10 rounded-full flex items-center justify-center">
-                  <i className="fas fa-utensils text-golden text-xl"></i>
+                  <UtensilsCrossed className="w-7 h-7 text-golden" />
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Tacos</h3>
               </div>
@@ -511,7 +511,7 @@ const Index = () => {
             <div className="menu-category">
               <div className="flex items-center justify-center gap-3 mb-8">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <i className="fas fa-bread-slice text-primary text-xl"></i>
+                  <Sandwich className="w-7 h-7 text-primary" />
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Sandwichs</h3>
               </div>
@@ -528,41 +528,29 @@ const Index = () => {
               </div>
             </div>
 
-            {/* Accompagnements */}
+            {/* Accompagnements, Extras & Desserts - Grid continue */}
             <div className="menu-category">
               <div className="flex items-center justify-center gap-3 mb-8">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <i className="fas fa-box text-primary text-xl"></i>
+                  <Package2 className="w-7 h-7 text-primary" />
                 </div>
-                <h3 className="text-3xl font-bold text-foreground">Accompagnements</h3>
+                <h3 className="text-3xl font-bold text-foreground">Accompagnements, Extras & Desserts</h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                {menuData.accompagnements.map((item, index) => (
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                {[...menuData.accompagnements, ...menuData.extras].map((item, index) => (
                   <div key={index} className="food-card p-6">
+                    {('image' in item) && (
+                      <div className="mb-4 overflow-hidden rounded-xl">
+                        <img 
+                          src={(item as any).image} 
+                          alt={item.name}
+                          className="w-full h-48 object-cover transition-smooth hover:scale-110"
+                        />
+                      </div>
+                    )}
                     <div className="flex justify-between items-start mb-2">
                       <h4 className="font-bold text-lg text-foreground">{item.name}</h4>
-                      <span className="font-bold text-lg text-primary ml-4">{item.price}</span>
-                    </div>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Extras & Desserts */}
-            <div className="menu-category">
-              <div className="flex items-center justify-center gap-3 mb-8">
-                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
-                  <i className="fas fa-cookie-bite text-primary text-xl"></i>
-                </div>
-                <h3 className="text-3xl font-bold text-foreground">Extras & Desserts</h3>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                {menuData.extras.map((item, index) => (
-                  <div key={index} className="food-card p-6">
-                    <div className="flex justify-between items-start mb-2">
-                      <h4 className="font-bold text-lg text-foreground">{item.name}</h4>
-                      <span className="font-bold text-lg text-primary ml-4">{item.price}</span>
+                      <span className="font-bold text-lg text-primary ml-4 whitespace-nowrap">{item.price}</span>
                     </div>
                     <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
                   </div>
@@ -574,8 +562,6 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Avis Clients */}
-      <CustomerReviews />
 
       {/* Frites Highlight Section */}
       <section id="frites" className="py-20 hero-gradient relative overflow-hidden">
@@ -646,7 +632,7 @@ const Index = () => {
                   
                   <div className="space-y-6">
                     <div className="flex items-start space-x-4">
-                      <i className="fas fa-map-marker-alt text-primary text-xl mt-1 flex-shrink-0"></i>
+                      <MapPin className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
                       <div>
                         <p className="font-semibold text-foreground">Adresse</p>
                         <p className="text-muted-foreground">13 Rue Anglaise</p>
@@ -663,7 +649,7 @@ const Index = () => {
                     </div>
                     
                     <div className="flex items-start space-x-4">
-                      <i className="fas fa-phone text-primary text-xl mt-1 flex-shrink-0"></i>
+                      <Phone className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
                       <div>
                         <p className="font-semibold text-foreground">Téléphone</p>
                         <a href="tel:+33952915571" className="text-xl font-bold text-primary hover:underline">
@@ -674,7 +660,7 @@ const Index = () => {
                     </div>
                     
                     <div className="flex items-start space-x-4">
-                      <i className="fas fa-clock text-primary text-xl mt-1 flex-shrink-0"></i>
+                      <Clock className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
                       <div>
                         <p className="font-semibold text-foreground">Horaires d'ouverture</p>
                         <div className="text-muted-foreground space-y-1">
@@ -688,7 +674,7 @@ const Index = () => {
 
                   <div className="mt-8 space-y-4">
                     <Button variant="cta" size="lg" className="w-full">
-                      <i className="fas fa-phone mr-2 hidden sm:inline"></i>
+                      <Phone className="w-5 h-5 mr-2 hidden sm:inline" />
                       <span className="hidden sm:inline">Appeler : </span>09 52 91 55 71
                     </Button>
                   </div>
