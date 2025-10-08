@@ -14,15 +14,11 @@ import fritesImage from "@/assets/frites-belges-realistic.jpg";
 import burgerImage from "@/assets/burger-chti-realistic.jpg";
 import tacosImage from "@/assets/tacos-realistic.png";
 import kapSaloonImage from "@/assets/kap-saloon-realistic.png";
-<<<<<<< HEAD
 import kebabImage from "@/assets/kebab-realistic.png";
-=======
-import kebabImage from "@/assets/kebab-realistic.jpg";
 import saladeViandesImage from "@/assets/salade-viandes.jpg";
 import miniBurgerImage from "@/assets/mini-burger.jpg";
 import tiramisuImage from "@/assets/tiramisu.jpg";
-import boissonsImage from "@/assets/boissons.jpg";
->>>>>>> b021841e8567418deb24dfd4ebd24b676fa62a0e
+import boissonsImage from "@/assets/boissons.png";
 
 const Index = () => {
   const scrollToSection = (sectionId: string) => {
