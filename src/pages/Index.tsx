@@ -70,20 +70,8 @@ const Index = () => {
     ],
     kebabs: [
       {
-        name: "Kebab Faluche",
-        description: "Viande d'agneau, pain , crudités, sauce au choix",
-        price: "5,50€",
-        image: kebabImage
-      },
-      {
-        name: "Kebab Galette",
-        description: "Viande d'agneau, pain libanais grillé, crudités fraîches, sauce au choix",
-        price: "5,50€",
-        image: kebabImage
-      },
-      {
-        name: "Kebab Baguette",
-        description: "Viande d'agneau, pain baguette, crudités fraîches, sauce au choix",
+        name: "Kebab Galette/ Baguette/ Faluche",
+        description: "Viande d'agneau, pain, crudités fraîches, sauce au choix",
         price: "5,50€",
         image: kebabImage
       },
@@ -96,19 +84,19 @@ const Index = () => {
     ],
     tacos: [
       {
-        name: "Tacos S",
+        name: "Tacos L",
         description: "Tortilla grillée, viande au choix, fromage fondu, crudités",
         price: "6,00€",
         image: tacosImage
       },
       {
-        name: "Tacos M",
+        name: "Tacos XL",
         description: "Tortilla grillée, double viande, fromage, crudités, sauces",
         price: "8,50€",
         image: tacosImage
       },
       {
-        name: "Tacos XL",
+        name: "Tacos Géant",
         description: "Grande tortilla, triple garniture, fromage généreux, crudités fraîches",
         price: "10,00€",
         image: tacosImage
@@ -123,29 +111,14 @@ const Index = () => {
     },
     sandwichs: [
       {
-        name: "Sandwich Crâbe-surimi",
-        description: "Froid, Tartinable de crâbe , Avec ou sans crudités",
+        name: "Sandwich Froid",
+        description: "Crâbe-surimi ou Thon, Avec ou sans crudités",
         price: "4€"
       },
       {
-        name: "Sandwich au Thon",
-        description: "Froid, Tartinable de thon , Avec ou sans crudités",
-        price: "4€"
-      },
-      {
-        name: "Sandwich Chicken",
-        description: "Viande de Poulet, crudités",
-        price: "4,50€"
-      },
-      {
-        name: "Sandwich Poulet Curry",
-        description: "Poulet, salade, tomate, oignons, Curry",
-        price: "4,50€"
-      },
-      {
-        name: "Sandwich viande",
-        description: "Viandes au choix, salade, tomate, oignons, Curry",
-        price: "5€"
+        name: "Sandwich Chaud",
+        description: "Viande de Poulet ou viandes au choix(Merguez, kefta, Fricadelle, Steak, Mexicanos), crudités, Curry/Paprika...",
+        price: "5,00€"
       }
     ],
     kapSaloon: {
@@ -163,8 +136,8 @@ const Index = () => {
         image: fritesImage
       },
       {
-        name: "Salade de Viandes",
-        description: "Mélange de viandes grillées, salade verte, tomates, concombres",
+        name: "Salade avec 1 viande",
+        description: "Viandes grillées, salade verte, crudités",
         price: "5,00€",
         image: saladeViandesImage
       }
@@ -179,13 +152,13 @@ const Index = () => {
       {
         name: "Tiramisus & Bonbons",
         description: "Dessert italien fait maison, café et mascarpone - Bonbons du Nord gratuits pour les enfants",
-        price: "3,50€",
+        price: "3,00€",
         image: tiramisuImage
       },
       {
         name: "Boissons",
         description: "Coca, Fanta, Sprite, Eau, Energy drinks et softs",
-        price: "à partir de 1,50€",
+        price: "à partir de 1,60€",
         image: boissonsImage
       }
     ]
@@ -206,7 +179,7 @@ const Index = () => {
             </div>
             <div className="hidden md:flex items-center lg:space-x-6 md:space-x-4">
               <button onClick={() => scrollToSection('accueil')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Accueil</button>
-              <button onClick={() => scrollToSection('menu')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Menu</button>
+              <button onClick={() => scrollToSection('menu')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Menus</button>
               <button onClick={() => scrollToSection('tacos-specialite')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Nos Tacos</button>
               <button onClick={() => scrollToSection('frites')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Nos Frites</button>
               <button onClick={() => scrollToSection('partenaires')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Nos Partenaires</button>
@@ -382,7 +355,7 @@ const Index = () => {
                     <div className="w-10 h-10 bg-golden/20 rounded-full flex items-center justify-center">
                       <UtensilsCrossed className="w-6 h-6 text-golden" />
                     </div>
-                    <h3 className="text-2xl sm:text-3xl font-bold text-golden">TACOS BERGUES</h3>
+                    <h3 className="text-2xl sm:text-3xl font-bold text-golden">TACOS BERGUOIS</h3>
                   </div>
                   <p className="text-lg text-muted-foreground">Généreux à souhait !</p>
                 </div>
