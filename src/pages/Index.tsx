@@ -15,6 +15,10 @@ import burgerImage from "@/assets/burger-chti-realistic.jpg";
 import tacosImage from "@/assets/tacos-realistic.png";
 import kapSaloonImage from "@/assets/kap-saloon-realistic.png";
 import kebabImage from "@/assets/kebab-realistic.jpg";
+import saladeViandesImage from "@/assets/salade-viandes.jpg";
+import miniBurgerImage from "@/assets/mini-burger.jpg";
+import tiramisuImage from "@/assets/tiramisu.jpg";
+import boissonsImage from "@/assets/boissons.jpg";
 
 const Index = () => {
   const scrollToSection = (sectionId: string) => {
@@ -161,14 +165,16 @@ const Index = () => {
       {
         name: "Salade de Viandes",
         description: "Mélange de viandes grillées, salade verte, tomates, concombres",
-        price: "5,00€"
+        price: "5,00€",
+        image: saladeViandesImage
       }
     ],
     extras: [
       {
         name: "Mini Burger",
         description: "Format enfant ou en-cas, steak, fromage, pain moelleux",
-        price: "3,00€"
+        price: "3,00€",
+        image: miniBurgerImage
       },
       {
         name: "Bonbons",
@@ -178,12 +184,14 @@ const Index = () => {
       {
         name: "Tiramisus",
         description: "Dessert italien fait maison, café et mascarpone",
-        price: "3,50€"
+        price: "3,50€",
+        image: tiramisuImage
       },
       {
         name: "Boissons",
         description: "Coca, Fanta, Sprite, Eau, Energy drinks et softs",
-        price: "à partir de 1,50€"
+        price: "à partir de 1,50€",
+        image: boissonsImage
       }
     ]
   };
@@ -248,7 +256,7 @@ const Index = () => {
                   onClick={() => window.open('tel:+33952915571', '_self')}
                 >
                   <Phone className="w-6 h-6 mr-3" />
-                  Appelez maintenant : 09 52 91 55 71
+                  Appelez : 09 52 91 55 71
                 </Button>
                 
                 <div className="flex flex-col sm:flex-row gap-3">
@@ -431,7 +439,7 @@ const Index = () => {
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Burgers</h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
                 {menuData.burgers.map((item, index) => (
                   <div key={index} className="food-card p-6 group">
                     <div className="mb-4 overflow-hidden rounded-xl">
@@ -442,10 +450,10 @@ const Index = () => {
                       />
                     </div>
                     <div className="flex justify-between items-start mb-2">
-                      <h4 className="font-bold text-xl text-foreground">{item.name}</h4>
-                      <span className="font-bold text-xl text-primary ml-4">{item.price}</span>
+                      <h4 className="font-bold md:text-base lg:text-lg text-foreground">{item.name}</h4>
+                      <span className="font-bold md:text-base lg:text-lg text-primary ml-2 md:ml-3 whitespace-nowrap">{item.price}</span>
                     </div>
-                    <p className="text-muted-foreground leading-relaxed">{item.description}</p>
+                    <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
                   </div>
                 ))}
               </div>
@@ -459,7 +467,7 @@ const Index = () => {
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Kebabs</h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {menuData.kebabs.map((item, index) => (
                   <div key={index} className="food-card p-6 group">
                     <div className="mb-4 overflow-hidden rounded-xl">
@@ -470,8 +478,8 @@ const Index = () => {
                       />
                     </div>
                     <div className="flex justify-between items-start mb-2">
-                      <h4 className="font-bold text-lg text-foreground">{item.name}</h4>
-                      <span className="font-bold text-lg text-primary ml-4">{item.price}</span>
+                      <h4 className="font-bold md:text-base lg:text-lg text-foreground">{item.name}</h4>
+                      <span className="font-bold md:text-base lg:text-lg text-primary ml-2 md:ml-3 whitespace-nowrap">{item.price}</span>
                     </div>
                     <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
                   </div>
@@ -487,7 +495,7 @@ const Index = () => {
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Tacos</h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {menuData.tacos.map((item, index) => (
                   <div key={index} className="food-card p-6 group">
                     <div className="mb-4 overflow-hidden rounded-xl">
@@ -498,8 +506,8 @@ const Index = () => {
                       />
                     </div>
                     <div className="flex justify-between items-start mb-2">
-                      <h4 className="font-bold text-lg text-foreground">{item.name}</h4>
-                      <span className="font-bold text-lg text-primary ml-4">{item.price}</span>
+                      <h4 className="font-bold md:text-base lg:text-lg text-foreground">{item.name}</h4>
+                      <span className="font-bold md:text-base lg:text-lg text-primary ml-2 md:ml-3 whitespace-nowrap">{item.price}</span>
                     </div>
                     <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
                   </div>
@@ -515,12 +523,12 @@ const Index = () => {
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Sandwichs</h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {menuData.sandwichs.map((item, index) => (
                   <div key={index} className="food-card p-6">
                     <div className="flex justify-between items-start mb-2">
-                      <h4 className="font-bold text-lg text-foreground">{item.name}</h4>
-                      <span className="font-bold text-lg text-primary ml-4">{item.price}</span>
+                      <h4 className="font-bold md:text-base lg:text-lg text-foreground">{item.name}</h4>
+                      <span className="font-bold md:text-base lg:text-lg text-primary ml-2 md:ml-3 whitespace-nowrap">{item.price}</span>
                     </div>
                     <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
                   </div>
@@ -536,21 +544,21 @@ const Index = () => {
                 </div>
                 <h3 className="text-3xl font-bold text-foreground">Accompagnements, Extras & Desserts</h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {[...menuData.accompagnements, ...menuData.extras].map((item, index) => (
-                  <div key={index} className="food-card p-6">
+                  <div key={index} className="food-card p-6 group">
                     {('image' in item) && (
                       <div className="mb-4 overflow-hidden rounded-xl">
                         <img 
                           src={(item as any).image} 
                           alt={item.name}
-                          className="w-full h-48 object-cover transition-smooth hover:scale-110"
+                          className="w-full h-48 object-cover transition-smooth group-hover:scale-110"
                         />
                       </div>
                     )}
                     <div className="flex justify-between items-start mb-2">
-                      <h4 className="font-bold text-lg text-foreground">{item.name}</h4>
-                      <span className="font-bold text-lg text-primary ml-4 whitespace-nowrap">{item.price}</span>
+                      <h4 className="font-bold md:text-base lg:text-lg text-foreground">{item.name}</h4>
+                      <span className="font-bold md:text-base lg:text-lg text-primary ml-2 md:ml-3 whitespace-nowrap">{item.price}</span>
                     </div>
                     <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
                   </div>
