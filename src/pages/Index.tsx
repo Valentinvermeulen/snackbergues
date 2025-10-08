@@ -177,13 +177,8 @@ const Index = () => {
         image: miniBurgerImage
       },
       {
-        name: "Bonbons",
-        description: "Sélection de bonbons du Nord pour les enfants",
-        price: "Gratuit pour les enfants"
-      },
-      {
-        name: "Tiramisus",
-        description: "Dessert italien fait maison, café et mascarpone",
+        name: "Tiramisus & Bonbons",
+        description: "Dessert italien fait maison, café et mascarpone - Bonbons du Nord gratuits pour les enfants",
         price: "3,50€",
         image: tiramisuImage
       },
