@@ -18,7 +18,7 @@ export const MobileMenu = ({ onNavigate }: MobileMenuProps) => {
     <div className="md:hidden">
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="text-white p-2 hover:bg-white/10 rounded-lg transition-smooth"
+        className="text-gray-800 p-2 hover:bg-gray-100 rounded-lg transition-smooth"
         aria-label="Menu"
       >
         {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}

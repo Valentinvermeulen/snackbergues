@@ -9,7 +9,7 @@ import { MobileMenu } from "@/components/MobileMenu";
 import { PartnersSection } from "@/components/PartnersSection";
 import { Phone, MapPin, Clock, Star, ChefHat, Zap, Heart, Crown, UtensilsCrossed, Beef, Cookie, Sandwich, Package2 } from "lucide-react";
 import { FaFacebook, FaInstagram, FaSnapchat } from "react-icons/fa";
-import logoSnackBergues from "@/assets/logo-snack-bergues.jpg";
+import logoSnackBergues from "@/assets/logo-snack-bergues-transparent.png";
 import fritesImage from "@/assets/frites-belges-realistic.jpg";
 import burgerImage from "@/assets/burger-chti-realistic.jpg";
 import tacosImage from "@/assets/tacos-realistic.png";
@@ -201,16 +201,16 @@ const Index = () => {
                 className="h-14 sm:h-16 w-auto"
               />
             </div>
-            <div className="hidden md:flex items-center space-x-6">
-              <button onClick={() => scrollToSection('accueil')} className="text-gray-800 hover:text-primary transition-smooth font-medium">Accueil</button>
-              <button onClick={() => scrollToSection('menu')} className="text-gray-800 hover:text-primary transition-smooth font-medium">Menu</button>
-              <button onClick={() => scrollToSection('tacos-specialite')} className="text-gray-800 hover:text-primary transition-smooth font-medium">Nos Tacos</button>
-              <button onClick={() => scrollToSection('frites')} className="text-gray-800 hover:text-primary transition-smooth font-medium">Nos Frites</button>
-              <button onClick={() => scrollToSection('partenaires')} className="text-gray-800 hover:text-primary transition-smooth font-medium">Nos Partenaires</button>
-              <button onClick={() => scrollToSection('contact')} className="text-gray-800 hover:text-primary transition-smooth font-medium">Contact</button>
-              <Button variant="cta" size="sm">
-                <Phone className="w-4 h-4 mr-2" />
-                09 52 91 55 71
+            <div className="hidden md:flex items-center lg:space-x-6 md:space-x-4">
+              <button onClick={() => scrollToSection('accueil')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Accueil</button>
+              <button onClick={() => scrollToSection('menu')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Menu</button>
+              <button onClick={() => scrollToSection('tacos-specialite')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Nos Tacos</button>
+              <button onClick={() => scrollToSection('frites')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Nos Frites</button>
+              <button onClick={() => scrollToSection('partenaires')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Nos Partenaires</button>
+              <button onClick={() => scrollToSection('contact')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Contact</button>
+              <Button variant="cta" size="sm" className="lg:text-base md:text-xs lg:px-4 md:px-2">
+                <Phone className="lg:w-4 lg:h-4 md:w-3 md:h-3 mr-1 lg:mr-2" />
+                Appelez : 09 52 91 55 71
               </Button>
             </div>
             <MobileMenu onNavigate={scrollToSection} />
