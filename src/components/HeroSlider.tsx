@@ -10,9 +10,9 @@ import kebabImage from "@/assets/kebab-realistic.png";
 const slides = [
   {
     image: fritesImage,
-    title: "Frites Belges",
-    subtitle: "Double cuisson authentique",
-    description: "La vraie tradition belge, croustillantes à l'extérieur, fondantes à l'intérieur"
+    title: "Friterie & Snack",
+    subtitle: "Le meilleur des deux mondes",
+    description: "Nos frites belges authentiques et nos spécialités snack : kebabs, burgers, tacos... Pour le plaisir de nos clients !"
   },
   {
     image: burgerImage,

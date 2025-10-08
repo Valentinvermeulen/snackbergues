@@ -18,7 +18,7 @@ export const MobileMenu = ({ onNavigate }: MobileMenuProps) => {
     <div className="md:hidden">
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="text-white p-2 hover:bg-white/10 rounded-lg transition-smooth"
+        className="text-gray-800 p-2 hover:bg-gray-100 rounded-lg transition-smooth"
         aria-label="Menu"
       >
         {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -64,12 +64,16 @@ export const MobileMenu = ({ onNavigate }: MobileMenuProps) => {
               Contact
             </button>
             <div className="pt-2 border-t border-border/20">
-              <a 
-                href="tel:+33952915571" 
-                className="block w-full text-center text-white bg-primary hover:bg-primary/90 py-3 px-4 rounded-lg font-medium transition-smooth"
+              <Button 
+                variant="cta" 
+                className="w-full"
+                asChild
               >
-                09 52 91 55 71
-              </a>
+                <a href="tel:+33952915571" className="flex items-center justify-center">
+                  <Phone className="w-4 h-4 mr-2" />
+                  Appelez : 09 52 91 55 71
+                </a>
+              </Button>
             </div>
           </div>
         </div>
