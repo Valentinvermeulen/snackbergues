@@ -292,12 +292,12 @@ const Index = () => {
             </div>
             <div className="hidden md:flex items-center lg:space-x-6 md:space-x-4">
               <button onClick={() => scrollToSection('accueil')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Accueil</button>
-              <a href="/notre-concept" className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">
-                Notre concept
-              </a>
               <button onClick={() => scrollToSection('menu')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Nos Menus</button>
               <button onClick={() => scrollToSection('partenaires')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Nos Partenaires</button>
               <button onClick={() => scrollToSection('contact')} className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">Contact</button>
+              <a href="/notre-concept" className="text-gray-800 hover:text-primary transition-smooth font-medium lg:text-base md:text-sm">
+                Notre concept
+              </a>
               <div className="flex items-center space-x-3">
                 <Button variant="cta" size="sm" className="lg:text-base md:text-xs lg:px-4 md:px-2">
                   <Phone className="lg:w-4 lg:h-4 md:w-3 md:h-3 mr-1 lg:mr-2" />
@@ -868,7 +868,7 @@ const Index = () => {
                   </div>
                   <div className="order-1 md:order-2 overflow-hidden rounded-2xl shadow-card">
                     <img
-                      src="/menu-enfant.jpg"
+                      src="/Menuenfant.png"
                       alt="Menu enfant SNACK BERGUES"
                       className="w-full h-56 object-cover"
                     />
