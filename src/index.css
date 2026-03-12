@@ -1,9 +1,9 @@
+/* Font Awesome Icons */
+@import url('@fortawesome/fontawesome-free/css/all.min.css');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-/* Font Awesome Icons */
-@import url('@fortawesome/fontawesome-free/css/all.min.css');
 
 /* SNACK BERGUES Design System - Modern restaurant palette rouge et noir */
 
@@ -189,4 +189,10 @@
   .cta-glow:hover {
     box-shadow: var(--shadow-glow);
   }
+
+  /* Masquer le branding Elfsight dans le widget d'avis */
+  .elfsight-app-c6b335e3-fa51-499e-9d03-e3522a7dc063 a[href*="elfsight.com/google-reviews-widget"] {
+    display: none !important;
+  }
+
 }
